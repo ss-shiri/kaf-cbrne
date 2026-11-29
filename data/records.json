@@ -1,5 +1,5 @@
 {
- "compiled": "2026-11-28",
+ "compiled": "2026-11-29",
  "source": "curated + auto",
  "records": [
   {
@@ -1723,6 +1723,91 @@
    "ingested_at": "2026-11-18T11:23:44+00:00"
   },
   {
+   "id": "a-3dc2edce3d4e",
+   "title": "Siemens RUGGEDCOM APE1808",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T06:45:21+00:00"
+  },
+  {
+   "id": "a-61a245596238",
+   "title": "Siemens Industrial Software Products",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T06:45:21+00:00"
+  },
+  {
+   "id": "a-08ce3d24a7fb",
+   "title": "Siemens SIMATIC WinCC",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T06:45:21+00:00"
+  },
+  {
+   "id": "a-b19ddf5ee5a7",
+   "title": "Dorsett Controls InfoScan",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T06:45:21+00:00"
+  },
+  {
+   "id": "a-9b206ba40190",
+   "title": "Siemens Industrial Automation Software Products",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T06:45:21+00:00"
+  },
+  {
    "id": "a-e72579b5cf5c",
    "title": "Siemens ROS#",
    "source_name": "CISA Advisories",
@@ -1961,91 +2046,6 @@
    "ingested_at": "2026-11-18T02:48:05+00:00"
   },
   {
-   "id": "a-5551a5e95648",
-   "title": "World News in Brief: Ebola cases double in DR Congo, chemical exposure starts before birth, Türk concern over EU-Rwanda transfer plan",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168827",
-   "published_date": "2026-11-17",
-   "doc_type": "outbreak news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The Ebola outbreak in the Democratic Republic of the Congo (DRC) has more than doubled in three months, with more than 11,000 cases and 5,400 deaths now reported in 67 health zones across eight provinces, the head of the World Health Organization (WHO) said on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T02:48:05+00:00"
-  },
-  {
-   "id": "a-b2ecc1b86565",
-   "title": "Joint Statement: Loss of U.S. Measles Elimination Status",
-   "source_name": "CDC Newsroom",
-   "source_url": "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html",
-   "published_date": "2026-11-17",
-   "doc_type": "outbreak news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Learn how CDC and partners plan to stop measles outbreaks and restore U.S. elimination status.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-17T18:22:20+00:00"
-  },
-  {
-   "id": "a-ba91c40cff93",
-   "title": "Siemens Mendix Studio Pro",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-   "published_date": "2026-11-17",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-17T18:22:18+00:00"
-  },
-  {
-   "id": "a-034dc02b18b8",
-   "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-   "published_date": "2026-11-17",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-17T18:22:18+00:00"
-  },
-  {
-   "id": "a-e5044354e361",
-   "title": "Siemens meta-iot2050",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-   "published_date": "2026-11-17",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-17T18:22:18+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2229,6 +2229,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-11-28T23:43:34+00:00",
- "sources_ok": "6/7"
+ "updated_at": "2026-11-29T06:55:08+00:00",
+ "sources_ok": "5/7"
 }
