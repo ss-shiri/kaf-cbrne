@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-0941ae54f557",
+   "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/11/1168892",
+   "published_date": "2026-11-29",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:33:49+00:00"
+  },
+  {
+   "id": "a-50f5752dc614",
+   "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/11/1168895",
+   "published_date": "2026-11-28",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:33:49+00:00"
+  },
+  {
    "id": "a-05eff5ba520c",
    "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
    "source_name": "UN News",
@@ -18,6 +52,23 @@
    "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
    "why_it_matters": "",
    "ingested_at": "2026-11-28T23:30:11+00:00"
+  },
+  {
+   "id": "a-20c12efbfe0f",
+   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/11/1168894",
+   "published_date": "2026-11-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:33:50+00:00"
   },
   {
    "id": "a-5c1439745009",
@@ -171,6 +222,91 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-11-26T16:40:20+00:00"
+  },
+  {
+   "id": "a-ecd9ac2bd38d",
+   "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168874",
+   "published_date": "2026-11-25",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Millions of people in Somalia still face severe food shortages and malnutrition despite the reduced risk of famine in Baidoa, global food security experts warned on Wednesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:34:48+00:00"
+  },
+  {
+   "id": "a-dc9294b26d40",
+   "title": "Gisèle Pelicot’s son: ‘Not being violent is the bare minimum’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168876",
+   "published_date": "2026-11-25",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Two years after the Mazan rape trial, David Pelicot has decided to put his name to the fight against sexual violence – and to confront what he calls the silence of men.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:34:37+00:00"
+  },
+  {
+   "id": "a-ef87bccbcc7a",
+   "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
+   "published_date": "2026-11-25",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a tent.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:34:26+00:00"
+  },
+  {
+   "id": "a-fbd459bfd8db",
+   "title": "Governments and experts gather in Nairobi to tackle the global housing crisis",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168873",
+   "published_date": "2026-11-25",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A home is a place where people can feel safe. Yet billions worldwide do not have a proper place to live. As the global housing crisis deepens, government representatives and housing experts are gathering at the United Nations in Nairobi from 26-27 November to discuss how to address it.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:34:15+00:00"
+  },
+  {
+   "id": "a-6c49407c6d40",
+   "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
+   "published_date": "2026-11-25",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN human rights chief Volker Türk on Wednesday warned of a widening risk of further atrocity crimes by Israel against Palestinians, saying violence in the occupied West Bank in recent months has heightened existential fears.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:34:04+00:00"
   },
   {
    "id": "a-88d8ae0747ac",
@@ -1723,6 +1859,74 @@
    "ingested_at": "2026-11-18T11:23:44+00:00"
   },
   {
+   "id": "a-b2ecc1b86565",
+   "title": "Joint Statement: Loss of U.S. Measles Elimination Status",
+   "source_name": "CDC Newsroom",
+   "source_url": "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html",
+   "published_date": "2026-11-17",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Learn how CDC and partners plan to stop measles outbreaks and restore U.S. elimination status.",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:37:43+00:00"
+  },
+  {
+   "id": "a-034dc02b18b8",
+   "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:37:41+00:00"
+  },
+  {
+   "id": "a-ba91c40cff93",
+   "title": "Siemens Mendix Studio Pro",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:37:41+00:00"
+  },
+  {
+   "id": "a-e5044354e361",
+   "title": "Siemens meta-iot2050",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+   "published_date": "2026-11-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-11-29T17:37:40+00:00"
+  },
+  {
    "id": "a-3dc2edce3d4e",
    "title": "Siemens RUGGEDCOM APE1808",
    "source_name": "CISA Advisories",
@@ -1840,210 +2044,6 @@
    "summary": "View CSAF Summary Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and ...",
    "why_it_matters": "",
    "ingested_at": "2026-11-28T23:32:09+00:00"
-  },
-  {
-   "id": "a-e06debcc5857",
-   "title": "Siemens SIMATIC",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-   "published_date": "2026-11-17",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-28T23:32:08+00:00"
-  },
-  {
-   "id": "a-de50a91d5cd8",
-   "title": "IAEA Reviews Progress of Zambia’s Infrastructure Development for Nuclear Power",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-reviews-progress-of-zambias-infrastructure-development-for-nuclear-power",
-   "published_date": "2026-11-17",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-27T01:36:00+00:00"
-  },
-  {
-   "id": "a-ee51aa7bd2ca",
-   "title": "Haiti: ‘Atrocious abuses’ continue as UN warns anti-gang operations must priortise civilian protection",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168823",
-   "published_date": "2026-11-17",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN human rights office, OHCHR has urged greater protection for civilians in Haiti amid ongoing “atrocious abuses” committed by gangs and intensified security operations.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:59:19+00:00"
-  },
-  {
-   "id": "a-52f6df53d8e3",
-   "title": "COP31: The push to protect warming oceans reaches the negotiating table",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168824",
-   "published_date": "2026-11-17",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "From identifying marine life with a cup of seawater to drawing on Indigenous knowledge to prevent wildfires, scientists and communities showcased both cutting-edge and time-tested ways to protect nature at COP31 on Tuesday. Yet turning innovation into action remains a challenge, with funding gaps ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:59:08+00:00"
-  },
-  {
-   "id": "a-f95be50214d0",
-   "title": "World News in Brief: Ebola cases double in DR Congo, chemical exposure starts before birth, Türk concern over EU-Rwanda transfer plan",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168827",
-   "published_date": "2026-11-17",
-   "doc_type": "outbreak news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The Ebola outbreak in the Democratic Republic of the Congo (DRC) has more than doubled in three months, with more than 11,000 cases and 5,400 deaths now reported in 67 health zones across eight provinces, the head of the World Health Organization (WHO) said on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:58:57+00:00"
-  },
-  {
-   "id": "a-e4999cabe3b0",
-   "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168828",
-   "published_date": "2026-11-17",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "This year has seen dramatically higher civilian casualties in Ukraine than any other year since the full-scale invasion of the eastern European country by Russia in February 2022, the UN Human Rights Monitoring Mission in Ukraine (HRMMU) said on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:58:47+00:00"
-  },
-  {
-   "id": "a-759f942c7b4b",
-   "title": "Winter rains deepen Gaza crisis amid restricted access and aid cuts",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168821",
-   "published_date": "2026-11-17",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Gaza is facing a deepening shelter, sanitation and food security crisis as winter rains flood makeshift shelters, destroy scarce food supplies and leave displaced families struggling to stay warm and fed.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-21T02:02:47+00:00"
-  },
-  {
-   "id": "a-22e7b8c4f6b4",
-   "title": "‘Hunger should not be a concern’: WFP steps in for families in Kenya who fled Ethiopia violence",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168822",
-   "published_date": "2026-11-17",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The World Food Programme (WFP) is assisting thousands of families who fled recent violence in Ethiopia for the Moyale area in neighbouring Kenya, the UN agency reported on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-21T02:02:42+00:00"
-  },
-  {
-   "id": "a-3eeaf72963fe",
-   "title": "Joint Statement: Loss of U.S. Measles Elimination Status",
-   "source_name": "CDC Newsroom",
-   "source_url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=766843",
-   "published_date": "2026-11-17",
-   "doc_type": "outbreak news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Learn how CDC and partners plan to stop measles outbreaks and restore U.S. elimination status.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T11:27:54+00:00"
-  },
-  {
-   "id": "a-9e1bb3c814f4",
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "published_date": "2026-11-17",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T02:51:55+00:00"
-  },
-  {
-   "id": "a-1994ebbcd3b9",
-   "title": "Critical Java Vulnerability Requires Immediate Patching",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-   "published_date": "2026-11-17",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T02:51:54+00:00"
-  },
-  {
-   "id": "a-90ecfa37a86a",
-   "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168828",
-   "published_date": "2026-11-17",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "This year has seen dramatically higher civilian casualties in Ukraine than any other year since the full-scale invasion of the eastern European country by Russia in February 2022, the UN Human Rights Monitoring Mission in Ukraine (HRMMU) said on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T02:48:05+00:00"
   },
   {
    "id": "nuc-02",
@@ -2229,6 +2229,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-11-29T06:55:08+00:00",
- "sources_ok": "5/7"
+ "updated_at": "2026-11-29T17:50:26+00:00",
+ "sources_ok": "6/7"
 }
