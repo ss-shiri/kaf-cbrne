@@ -1,7 +1,111 @@
 {
- "compiled": "2026-11-30",
+ "compiled": "2026-12-01",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-e9de45fc804a",
+   "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-atlas-initiative-holds-first-steering-committee-meeting-amid-strong-international-participation",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:12+00:00"
+  },
+  {
+   "id": "a-762fb6c2f03a",
+   "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-international-laboratories-confirm-marine-monitoring-data-reported-by-japan-under-additional-measures",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:12+00:00"
+  },
+  {
+   "id": "a-c80a034ab564",
+   "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/iaea-and-urenco-renew-partnership-on-workforce-development-with-total-contributions-exceeding-eur1-million",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:12+00:00"
+  },
+  {
+   "id": "a-f076f35c016e",
+   "title": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/12/opcw-launches-guidelines-prevent-misuse-chemicals-across-global-supply",
+   "published_date": "2026-12-01",
+   "doc_type": "policy",
+   "domain_tags": [
+    "Nuclear",
+    "Chemical",
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains THE HAGUE, Netherlands— 1 December Year —The Organisation for the Prohibition of Chemical Weapons (OPCW) launched the Indicative Guidelines on Know Your Customer (KYC) in the Chemical Supply Chain , providing ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:12+00:00"
+  },
+  {
+   "id": "a-c1d05bf362cd",
+   "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/11/1168900",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:48+00:00"
+  },
+  {
+   "id": "a-79b418c66bc2",
+   "title": "Access is key to ending AIDS, UN warns, in call to action",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/11/1168904",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:47+00:00"
+  },
   {
    "id": "a-51cfab1d0e6d",
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -157,6 +261,23 @@
    "ingested_at": "2026-11-30T22:13:39+00:00"
   },
   {
+   "id": "a-d1ac679cf450",
+   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/11/1168890",
+   "published_date": "2026-11-29",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:49+00:00"
+  },
+  {
    "id": "a-c16792b6969b",
    "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
    "source_name": "UN News",
@@ -191,6 +312,40 @@
    "ingested_at": "2026-11-29T17:33:49+00:00"
   },
   {
+   "id": "a-78f6d4c0dc26",
+   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+   "published_date": "2026-11-28",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:23:11+00:00"
+  },
+  {
+   "id": "a-5ebc48344e23",
+   "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+   "published_date": "2026-11-28",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:22:59+00:00"
+  },
+  {
    "id": "a-50f5752dc614",
    "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
    "source_name": "UN News",
@@ -223,6 +378,74 @@
    "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
    "why_it_matters": "",
    "ingested_at": "2026-11-28T23:30:11+00:00"
+  },
+  {
+   "id": "a-f6725fe35a11",
+   "title": "Putting survivors at the centre of gender-based violence services",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168885",
+   "published_date": "2026-11-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Reaching out for help can be an enormous step for survivors of gender-based violence (GBV), and what happens after walking through the doors of a support service can shape the path towards recovery and safety",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:23:56+00:00"
+  },
+  {
+   "id": "a-38c41a93f0e4",
+   "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
+   "published_date": "2026-11-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a decade of captivity and rape at the hands of Boko Haram militia.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:23:45+00:00"
+  },
+  {
+   "id": "a-7866375cf0a7",
+   "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+   "published_date": "2026-11-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:23:34+00:00"
+  },
+  {
+   "id": "a-5a44f530ee1f",
+   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+   "published_date": "2026-11-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:23:22+00:00"
   },
   {
    "id": "a-20c12efbfe0f",
@@ -308,6 +531,40 @@
    "summary": "Reaching out for help can be an enormous step for survivors of gender-based violence (GBV), and what happens after walking through the doors of a support service can shape the path towards recovery and safety",
    "why_it_matters": "",
    "ingested_at": "2026-11-28T03:11:05+00:00"
+  },
+  {
+   "id": "a-d16b4d1320ed",
+   "title": "Maritime trade stagnates amid geopolitical uncertainty",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
+   "published_date": "2026-11-26",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:24:18+00:00"
+  },
+  {
+   "id": "a-777d2895389c",
+   "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
+   "published_date": "2026-11-26",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-01T15:24:06+00:00"
   },
   {
    "id": "a-2739419495be",
@@ -1791,262 +2048,6 @@
    "ingested_at": "2026-11-19T20:21:39+00:00"
   },
   {
-   "id": "a-d33c201eee36",
-   "title": "Autonomy Logic OpenPLC Runtime",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-   "published_date": "2026-11-19",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T20:21:39+00:00"
-  },
-  {
-   "id": "a-aca0aadc75e0",
-   "title": "Update 376 – IAEA Director General Statement on Situation in Ukraine",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-376-iaea-director-general-statement-on-situation-in-ukraine",
-   "published_date": "2026-11-19",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T20:19:19+00:00"
-  },
-  {
-   "id": "a-1883c35b3f82",
-   "title": "IAEA and Global Partnership of Nuclear Communities Strengthen Cooperation on Local Engagement",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/iaea-and-global-partnership-of-nuclear-communities-strengthen-cooperation-on-local-engagement",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T20:19:19+00:00"
-  },
-  {
-   "id": "a-92e7ec2da3e7",
-   "title": "OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/opcw-fosters-young-scientists-committed-chemical-safety-security-and",
-   "published_date": "2026-11-19",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry Participants and instructors of the OPCW Education and Training Programme on the Peaceful Uses of Chemistry for Youth, held in Dhaka, Bangladesh, from 6 to 8 October 2026. (Photo: Bangladesh ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T11:21:38+00:00"
-  },
-  {
-   "id": "a-d26f0e9191e5",
-   "title": "Dozens more children killed in Yemen amid escalating hostilities",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168830",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN child rights agency, UNICEF, on Wednesday called for warring parties in Yemen to protect children as renewed conflict between Houthi rebels and Government forces approaches the three-month mark.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:58:35+00:00"
-  },
-  {
-   "id": "a-1c72c83612a1",
-   "title": "Patients running out of options as antibiotics stop working against common infections",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168832",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Common bacteria are becoming highly resistant to front-line and even “last-resort” antibiotics, the UN World Health Organization (WHO) said on Wednesday, warning that the situation today is worse than it was in 2019.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:58:24+00:00"
-  },
-  {
-   "id": "a-75b1c51bb2f1",
-   "title": "COP31 deadlock persists as countries launch new ‘climate reality check’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168833",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "With the clock running down at COP31 in Antalya, countries on Wednesday launched a new global check on whether climate promises are being kept, even as ministers remained deadlocked over some of the summit’s toughest questions: who pays, how fast the world moves away from fossil fuels and whether a ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:58:12+00:00"
-  },
-  {
-   "id": "a-d1c99c36f145",
-   "title": "COP31 deadlock persists as countries launch new ‘climate reality check’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168833",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "With the clock running down at COP31 in Antalya, countries on Wednesday launched a new global check on whether climate promises are being kept, even as ministers remained deadlocked over some of the summit’s toughest questions: who pays, how fast the world moves away from fossil fuels and whether a ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T11:21:47+00:00"
-  },
-  {
-   "id": "a-2c264306f50c",
-   "title": "Patients running out of options as antibiotics stop working against common infections",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168832",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Common bacteria are becoming highly resistant to front-line and even “last-resort” antibiotics, the UN World Health Organization (WHO) said on Wednesday, warning that the situation today is worse than it was in 2019.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T11:21:47+00:00"
-  },
-  {
-   "id": "a-27a38dbf07c0",
-   "title": "IAEA Reviews Bangladesh’s Nuclear and Radiological Emergency Preparedness and Response",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-reviews-bangladeshs-nuclear-and-radiological-emergency-preparedness-and-response",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear",
-    "Radiological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T11:21:38+00:00"
-  },
-  {
-   "id": "a-3ed52d5f6f12",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-11-18",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2024-10441 Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability CVE-2026-40217 BerriAI LiteLLM Unprotected Alternate ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T02:27:05+00:00"
-  },
-  {
-   "id": "a-8bfce6439441",
-   "title": "Dozens more children killed in Yemen amid escalating hostilities",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168830",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN child rights agency, UNICEF, on Wednesday called for warring parties in Yemen to protect children as renewed conflict between Houthi rebels and Government forces approaches the three-month mark.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T20:15:53+00:00"
-  },
-  {
-   "id": "a-bca3c94a4870",
-   "title": "IAEA Director General's Introductory Statement to the Board of Governors",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/statements/iaea-director-generals-introductory-statement-to-the-board-of-governors-18-november-2026",
-   "published_date": "2026-11-18",
-   "doc_type": "safeguards report",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "(As prepared for delivery) Just a few weeks ago, I was in New York presenting the IAEA’s annual report – your annual report – to the United Nations General Assembly.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T11:23:44+00:00"
-  },
-  {
-   "id": "a-aa0cf5ea3bc4",
-   "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-united-republic-of-tanzania-finds-commitment-to-strengthening-nuclear-security",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T11:23:44+00:00"
-  },
-  {
-   "id": "a-98025e690115",
-   "title": "Monaco provides EUR 40,000 in voluntary funding to enhance OPCW’s work",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/monaco-provides-eur-40000-voluntary-funding-enhance-opcws-work",
-   "published_date": "2026-11-18",
-   "doc_type": "news",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Monaco provides EUR 40,000 in voluntary funding to enhance OPCW’s work H.E. Mr Frédéric Labarrère, Permanent Representative of the Principality of Monaco to the OPCW, and Sabrina Dallafior, OPCW Director-General. (Photo: OPCW) The Principality of Monaco has contributed EUR 40,000 to the Trust Fund ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-18T11:23:44+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2230,6 +2231,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-11-30T22:38:15+00:00",
+ "updated_at": "2026-12-01T15:37:35+00:00",
  "sources_ok": "6/7"
 }
