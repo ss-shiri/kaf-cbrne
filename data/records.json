@@ -1,7 +1,143 @@
 {
- "compiled": "2026-12-01",
+ "compiled": "2026-12-02",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-861693b09a73",
+   "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T14:58:43+00:00"
+  },
+  {
+   "id": "a-48f7d481cde3",
+   "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T14:58:43+00:00"
+  },
+  {
+   "id": "a-ff5e7d85fd4c",
+   "title": "Nextgen Healthcare Mirth Connect",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T15:02:59+00:00"
+  },
+  {
+   "id": "a-63db10cf8095",
+   "title": "OFFIS DCMTK (DICOM Toolkit)",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T15:02:59+00:00"
+  },
+  {
+   "id": "a-958dbd98e3a0",
+   "title": "WAGO OS Linux",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+   "published_date": "2026-12-01",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T15:02:59+00:00"
+  },
+  {
+   "id": "a-a50e77742f87",
+   "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168906",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T14:59:03+00:00"
+  },
+  {
+   "id": "a-f15069efbc61",
+   "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168914",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T14:59:02+00:00"
+  },
+  {
+   "id": "a-076488659acf",
+   "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168908",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T14:59:02+00:00"
+  },
   {
    "id": "a-e9de45fc804a",
    "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
@@ -1878,163 +2014,10 @@
    "ingested_at": "2026-11-20T19:51:02+00:00"
   },
   {
-   "id": "a-148b104b6084",
-   "title": "Battle to control GPS and radio signals raises civilian safety concerns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168843",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "From aid convoys in conflict zones to passenger jets and cargo ships far out at sea, safe journeys depend on GPS, satellite navigation and old-fashioned radio transmissions. But these signals are increasingly being blocked or faked – and civilians are paying the price.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:12:04+00:00"
-  },
-  {
-   "id": "a-69b8d0f52129",
-   "title": "World’s top court finds Myanmar guilty of genocide against Rohingya",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168836",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The International Court of Justice, the principal judicial organ of the UN, delivered its judgment on Thursday in the case of The Gambia v. Myanmar on the application of the Genocide Convention, finding Myanmar responsible for the crime against the country’s ethnic Rohingya, the first such ruling ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:58:02+00:00"
-  },
-  {
-   "id": "a-5d4fede15600",
-   "title": "No government approval needed to form or join a group, UN rights committee says",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168837",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "People do not need their government’s permission to form or join an association, the UN Human Rights Committee said on Thursday, issuing new guidance as civic space shrinks around the world.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:51+00:00"
-  },
-  {
-   "id": "a-2c407319f618",
-   "title": "COP31: Ambition goes missing as fossil fuel language drops from draft deal",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168839",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A cat named Ambition went missing again at COP31 on Thursday. While activists delivered the message with humour, it reflected a serious concern: explicit references to moving away from fossil fuels had disappeared from the latest draft climate agreement. On the eve of the summit's scheduled close, ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:39+00:00"
-  },
-  {
-   "id": "a-010dfae063a8",
-   "title": "‘Losing the battle’: AI hands predators new ways to target children",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168841",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Artificial intelligence (AI) is handing predators and criminal groups new ways to groom, extort and exploit children, while efforts to protect them are failing to keep pace, senior UN officials warned on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:29+00:00"
-  },
-  {
-   "id": "a-e8196ed043e0",
-   "title": "Peacekeeping: With 500 paternity and child support claims unresolved, UN scales up accountability",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168842",
-   "published_date": "2026-11-19",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN is adding new accountability measures to better support children fathered by peacekeepers, the Under-Secretary-General for Management Strategy, Policy and Compliance, Catherine Pollard, announced Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:18+00:00"
-  },
-  {
-   "id": "a-4a4411d29cde",
-   "title": "Battle to control GPS and radio signals raises civilian safety concerns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168843",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "From aid convoys in conflict zones to passenger jets and cargo ships far out at sea, safe journeys depend on GPS, satellite navigation and old-fashioned radio transmissions. But these signals are increasingly being blocked or faked – and civilians are paying the price.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-20T11:10:06+00:00"
-  },
-  {
-   "id": "a-a507eaa3d16e",
-   "title": "Peacekeeping: With 500 paternity and child support claims unresolved, UN scales up accountability",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168842",
-   "published_date": "2026-11-19",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN is adding new accountability measures to better support children fathered by peacekeepers, the Under-Secretary-General for Management Strategy, Policy and Compliance, Catherine Pollard, announced Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-20T11:10:06+00:00"
-  },
-  {
-   "id": "a-3d93398289d8",
-   "title": "Elecbrakes EB2, VM1, ELBC2000",
+   "id": "a-d33c201eee36",
+   "title": "Autonomy Logic OpenPLC Runtime",
    "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-   "published_date": "2026-11-19",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of Elecbrakes EB2, VM1, ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-19T20:21:39+00:00"
-  },
-  {
-   "id": "a-2ef55f052227",
-   "title": "libumqtt",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
    "published_date": "2026-11-19",
    "doc_type": "advisory",
    "domain_tags": [
@@ -2043,9 +2026,26 @@
    "topic_tags": [],
    "reliability": "A2",
    "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt <=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt ...",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC ...",
    "why_it_matters": "",
-   "ingested_at": "2026-11-19T20:21:39+00:00"
+   "ingested_at": "2026-12-02T15:03:01+00:00"
+  },
+  {
+   "id": "a-92e7ec2da3e7",
+   "title": "OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/11/opcw-fosters-young-scientists-committed-chemical-safety-security-and",
+   "published_date": "2026-11-19",
+   "doc_type": "policy",
+   "domain_tags": [
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry Participants and instructors of the OPCW Education and Training Programme on the Peaceful Uses of Chemistry for Youth, held in Dhaka, Bangladesh, from 6 to 8 October 2026. (Photo: Bangladesh ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-02T14:58:46+00:00"
   },
   {
    "id": "nuc-02",
@@ -2231,6 +2231,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-01T15:37:35+00:00",
+ "updated_at": "2026-12-02T15:16:52+00:00",
  "sources_ok": "6/7"
 }
