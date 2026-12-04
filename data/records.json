@@ -1,7 +1,229 @@
 {
- "compiled": "2026-12-02",
+ "compiled": "2026-12-04",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-7774387d0ab0",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-04",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:38:24+00:00"
+  },
+  {
+   "id": "a-9fc8a62300f7",
+   "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+   "published_date": "2026-12-04",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:18+00:00"
+  },
+  {
+   "id": "a-e6ef3d910120",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published_date": "2026-12-03",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:38:24+00:00"
+  },
+  {
+   "id": "a-cfe5d651daee",
+   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168923",
+   "published_date": "2026-12-03",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:38+00:00"
+  },
+  {
+   "id": "a-e2cf983f4954",
+   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168928",
+   "published_date": "2026-12-03",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:37+00:00"
+  },
+  {
+   "id": "a-961c68d90775",
+   "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168924",
+   "published_date": "2026-12-03",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a high-level open debate ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:37+00:00"
+  },
+  {
+   "id": "a-c17295698281",
+   "title": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/speeches-statements/2026/11/opening-statement-director-general-sabrina-dallafior",
+   "published_date": "2026-12-03",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Nuclear",
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties kviray Thu 03/12/2026 - 10:18 Opening Statement by OPCW Director-General Sabrina Dallafior Excellencies, distinguished delegates, good morning and welcome to the Thirty-First ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:20+00:00"
+  },
+  {
+   "id": "a-92e97d1a79d0",
+   "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
+   "published_date": "2026-12-03",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:18+00:00"
+  },
+  {
+   "id": "a-afe9b3a5523c",
+   "title": "Defense Critical Infrastructure Community Coordination Guide",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Army, Cybersecurity ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:38:24+00:00"
+  },
+  {
+   "id": "a-19574c01e063",
+   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168917",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:39+00:00"
+  },
+  {
+   "id": "a-f42b430f0d5c",
+   "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168915",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:39+00:00"
+  },
+  {
+   "id": "a-7a0680ac54f0",
+   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168920",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:38+00:00"
+  },
+  {
+   "id": "a-47acf0375179",
+   "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168919",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:38+00:00"
+  },
   {
    "id": "a-861693b09a73",
    "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
@@ -209,6 +431,91 @@
    "ingested_at": "2026-12-01T15:22:12+00:00"
   },
   {
+   "id": "a-ff313a065a29",
+   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:35:36+00:00"
+  },
+  {
+   "id": "a-53eeaa4ee59c",
+   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:35:25+00:00"
+  },
+  {
+   "id": "a-dc111f53bc7a",
+   "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:35:14+00:00"
+  },
+  {
+   "id": "a-815825776f86",
+   "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:35:03+00:00"
+  },
+  {
+   "id": "a-465a577d2057",
+   "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:34:52+00:00"
+  },
+  {
    "id": "a-c1d05bf362cd",
    "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
    "source_name": "UN News",
@@ -395,6 +702,23 @@
    "summary": "The latest developments in nuclear energy research and development (R&D) will be in the spotlight this week at the International Symposium on Nuclear Energy R&D: Advancements and Trends 2026.",
    "why_it_matters": "",
    "ingested_at": "2026-11-30T22:13:39+00:00"
+  },
+  {
+   "id": "a-c7f2fcf68979",
+   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+   "published_date": "2026-11-29",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-04T20:35:47+00:00"
   },
   {
    "id": "a-d1ac679cf450",
@@ -1725,329 +2049,6 @@
    "ingested_at": "2026-11-22T01:05:27+00:00"
   },
   {
-   "id": "a-4ca5f0408ad5",
-   "title": "Afghanistan restrictions prevent pregnant women from seeking medical help",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168844",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Aid and development agencies in Afghanistan warned on Friday of an escalating “assault” on the rights and freedoms of women and girls that is preventing growing numbers from accessing vital medical care.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:07:15+00:00"
-  },
-  {
-   "id": "a-ab65e8131104",
-   "title": "COP31: Countries demand stronger climate deal amid deadlock in Antalya",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168845",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A group of countries from Europe, Africa, Latin America and the Pacific has challenged the proposed COP31 agreement, demanding explicit action on fossil fuels and stronger climate finance. With the summit due to close on Friday, tensions are rising as activists warn the talks are headed for ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:07:04+00:00"
-  },
-  {
-   "id": "a-d1cb7a23f097",
-   "title": "WFP plans to assist 91 million in 2027 as hunger crisis deepens",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The World Food Programme (WFP) will require $12.1 billion to assist 91 million people next year but warned that millions more will go hungry as funding shortfalls continue and another global food crisis looms.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:06:53+00:00"
-  },
-  {
-   "id": "a-4c264f3d3537",
-   "title": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A day after the UN’s highest court found that Myanmar had committed genocide against the Rohingya, the President of the General Assembly visited the refugee camps in Cox’s Bazar, Bangladesh, urging the world to turn the landmark judgement into action.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:06:20+00:00"
-  },
-  {
-   "id": "a-8badd65ca927",
-   "title": "Bridgetown AI summit to tackle safety as risks outpace capacity to respond",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168854",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres is heading to Barbados to co-host a special summit on artificial intelligence (AI) safety on Monday, aimed at closing the gap between accelerating risks and many countries’ capacity to deal with the pace of development.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:06:08+00:00"
-  },
-  {
-   "id": "a-28d237598225",
-   "title": "Shattered playgrounds and freezing classrooms: Inside Ukraine’s deadliest year for children",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168847",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Amid the ruins of a twice-bombed Kyiv kindergarten as a day-long power cut continued, the UN Children’s Fund (UNICEF) on Friday highlighted the dangers to youngsters enduring another brutal winter in Ukraine, as child casualty numbers rise to record levels.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:11:52+00:00"
-  },
-  {
-   "id": "a-28246f6175c5",
-   "title": "West Bank: Record settler attacks mar olive harvest as UN urges Israel to protect farmers",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168849",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:11:42+00:00"
-  },
-  {
-   "id": "a-9c58036b027b",
-   "title": "WFP plans to assist 91 million in 2027 as hunger crisis deepens",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168846",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The World Food Programme (WFP) will require $12.1 billion to assist 91 million people next year but warned that millions more will go hungry as funding shortfalls continue and another global food crisis looms.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:06+00:00"
-  },
-  {
-   "id": "a-26252d2f4e19",
-   "title": "COP31: Countries demand stronger climate deal amid deadlock in Antalya",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168845",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A group of countries from Europe, Africa, Latin America and the Pacific has challenged the proposed COP31 agreement, demanding explicit action on fossil fuels and stronger climate finance. With the summit due to close on Friday, tensions are rising as activists warn the talks are headed for ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:06+00:00"
-  },
-  {
-   "id": "a-ec8f4195038d",
-   "title": "Afghanistan restrictions prevent pregnant women from seeking medical help",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168844",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Aid and development agencies in Afghanistan warned on Friday of an escalating “assault” on the rights and freedoms of women and girls that is preventing growing numbers from accessing vital medical care.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:06+00:00"
-  },
-  {
-   "id": "a-33a5520166dc",
-   "title": "Bridgetown AI summit to tackle safety as risks outpace capacity to respond",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168854",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres is heading to Barbados to co-host a special summit on artificial intelligence (AI) safety on Monday, aimed at closing the gap between accelerating risks and many countries’ capacity to deal with the pace of development.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:05+00:00"
-  },
-  {
-   "id": "a-7867fca6d22d",
-   "title": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168853",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A day after the UN’s highest court found that Myanmar had committed genocide against the Rohingya, the President of the General Assembly visited the refugee camps in Cox’s Bazar, Bangladesh, urging the world to turn the landmark judgement into action.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:05+00:00"
-  },
-  {
-   "id": "a-c9b23031b77e",
-   "title": "West Bank: Record settler attacks mar olive harvest as UN urges Israel to protect farmers",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168849",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-21T02:02:31+00:00"
-  },
-  {
-   "id": "a-cf640365a8b3",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-11-20",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability CVE-2026-76466 Cisco Expressway Series Use of ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-20T19:55:03+00:00"
-  },
-  {
-   "id": "a-f881e0de7f4c",
-   "title": "Shattered playgrounds and freezing classrooms: Inside Ukraine’s deadliest year for children",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168847",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Amid the ruins of a twice-bombed Kyiv kindergarten as a day-long power cut continued, the UN Children’s Fund (UNICEF) on Friday highlighted the dangers to youngsters enduring another brutal winter in Ukraine, as child casualty numbers rise to record levels.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-20T19:51:13+00:00"
-  },
-  {
-   "id": "a-a79d0482acb3",
-   "title": "Closing Remarks by Deputy Director-General Mekondjo Kaapanda-Girnus at the Twenty-Eighth Annual Meeting of National Authorities",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/speeches-statements/2026/11/closing-remarks-deputy-director-general-mekondjo-0",
-   "published_date": "2026-11-20",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Closing Remarks by Deputy Director-General Mekondjo Kaapanda-Girnus at the Twenty-Eighth Annual Meeting of National Authorities kviray Fri 20/11/2026 - 17:46 Closing remarks by the Deputy Director-General of the OPCW, Mekondjo Kaapanda-Girnus Thank you, and good afternoon, everyone, It is a ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-20T19:51:02+00:00"
-  },
-  {
-   "id": "a-a1415ae8086f",
-   "title": "Germany provides EUR 1.4 million in voluntary funding to enhance OPCW’s work",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/germany-provides-eur-14-million-voluntary-funding-enhance-opcws-work",
-   "published_date": "2026-11-20",
-   "doc_type": "news",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Germany provides EUR 1.4 million in voluntary funding to enhance OPCW’s work The Federal Republic of Germany contributed EUR 1.4 million to the Trust Fund for Syria Missions. The contribution to the Trust Fund for Syria Missions will enable the OPCW to continue its independent technical work in ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-20T19:51:02+00:00"
-  },
-  {
-   "id": "a-d33c201eee36",
-   "title": "Autonomy Logic OpenPLC Runtime",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-   "published_date": "2026-11-19",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-02T15:03:01+00:00"
-  },
-  {
-   "id": "a-92e7ec2da3e7",
-   "title": "OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/opcw-fosters-young-scientists-committed-chemical-safety-security-and",
-   "published_date": "2026-11-19",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry Participants and instructors of the OPCW Education and Training Programme on the Peaceful Uses of Chemistry for Youth, held in Dhaka, Bangladesh, from 6 to 8 October 2026. (Photo: Bangladesh ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-02T14:58:46+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2231,6 +2232,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-02T15:16:52+00:00",
+ "updated_at": "2026-12-04T20:51:09+00:00",
  "sources_ok": "6/7"
 }
