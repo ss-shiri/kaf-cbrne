@@ -1,7 +1,75 @@
 {
- "compiled": "2026-12-04",
+ "compiled": "2026-12-05",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-74269d52a1a4",
+   "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168930",
+   "published_date": "2026-12-04",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:23+00:00"
+  },
+  {
+   "id": "a-917f0c14b82d",
+   "title": "Gaza: Suspected meningitis cases quadruple",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168934",
+   "published_date": "2026-12-04",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:22+00:00"
+  },
+  {
+   "id": "a-4b6f0e16bd2b",
+   "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168932",
+   "published_date": "2026-12-04",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:22+00:00"
+  },
+  {
+   "id": "a-b5b3ae7152d8",
+   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168931",
+   "published_date": "2026-12-04",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:22+00:00"
+  },
   {
    "id": "a-7774387d0ab0",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -35,6 +103,57 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-04T20:34:18+00:00"
+  },
+  {
+   "id": "a-938203f00c29",
+   "title": "New plan centres persons with disabilities at heart of aid response",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+   "published_date": "2026-12-03",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:35+00:00"
+  },
+  {
+   "id": "a-434346d4503b",
+   "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168922",
+   "published_date": "2026-12-03",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:25+00:00"
+  },
+  {
+   "id": "a-22a76622fead",
+   "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168929",
+   "published_date": "2026-12-03",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:23+00:00"
   },
   {
    "id": "a-e6ef3d910120",
@@ -138,6 +257,108 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-04T20:34:18+00:00"
+  },
+  {
+   "id": "a-cd4b81ed74a5",
+   "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:50:42+00:00"
+  },
+  {
+   "id": "a-cb57d96fac5e",
+   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:50:31+00:00"
+  },
+  {
+   "id": "a-312a8b993688",
+   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:50:20+00:00"
+  },
+  {
+   "id": "a-02ffe159ca0e",
+   "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:50:09+00:00"
+  },
+  {
+   "id": "a-12cf93763115",
+   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:58+00:00"
+  },
+  {
+   "id": "a-1e487c1f4caa",
+   "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+   "published_date": "2026-12-02",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:49:47+00:00"
   },
   {
    "id": "a-afe9b3a5523c",
@@ -257,6 +478,108 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-02T14:58:43+00:00"
+  },
+  {
+   "id": "a-a9a0830372cb",
+   "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:51:50+00:00"
+  },
+  {
+   "id": "a-d4ce931684b8",
+   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:51:39+00:00"
+  },
+  {
+   "id": "a-d5b49e3da704",
+   "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:51:28+00:00"
+  },
+  {
+   "id": "a-23498ece9c25",
+   "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168911",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:51:17+00:00"
+  },
+  {
+   "id": "a-1a894d10e759",
+   "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:51:05+00:00"
+  },
+  {
+   "id": "a-6c2b07a6c548",
+   "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+   "published_date": "2026-12-01",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:50:53+00:00"
   },
   {
    "id": "a-ff5e7d85fd4c",
@@ -429,6 +752,40 @@
    "summary": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains THE HAGUE, Netherlands— 1 December Year —The Organisation for the Prohibition of Chemical Weapons (OPCW) launched the Indicative Guidelines on Know Your Customer (KYC) in the Chemical Supply Chain , providing ...",
    "why_it_matters": "",
    "ingested_at": "2026-12-01T15:22:12+00:00"
+  },
+  {
+   "id": "a-31a78f0f1166",
+   "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:52:33+00:00"
+  },
+  {
+   "id": "a-976d76703039",
+   "title": "Access is key to ending AIDS, UN warns, in call to action",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+   "published_date": "2026-11-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:52:12+00:00"
   },
   {
    "id": "a-ff313a065a29",
@@ -702,6 +1059,23 @@
    "summary": "The latest developments in nuclear energy research and development (R&D) will be in the spotlight this week at the International Symposium on Nuclear Energy R&D: Advancements and Trends 2026.",
    "why_it_matters": "",
    "ingested_at": "2026-11-30T22:13:39+00:00"
+  },
+  {
+   "id": "a-e65dbe2f612c",
+   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+   "published_date": "2026-11-29",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T02:53:18+00:00"
   },
   {
    "id": "a-c7f2fcf68979",
@@ -1674,381 +2048,6 @@
    "ingested_at": "2026-11-24T22:10:55+00:00"
   },
   {
-   "id": "a-803418bc069f",
-   "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168871",
-   "published_date": "2026-11-24",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "More than 364,000 people have been displaced in Yemen since the beginning of August as fighting and insecurity continue, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:10:54+00:00"
-  },
-  {
-   "id": "a-6180ec860e0a",
-   "title": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/opening-statement-director-general-thirty-first-session-conference-states",
-   "published_date": "2026-11-24",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Nuclear",
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties Opening Statement by OPCW Director-General Sabrina Dallafior at the Thirty-First Session of the Conference of the States Parties. (Photo: OPCW) Excellencies, distinguished delegates, good ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T09:20:06+00:00"
-  },
-  {
-   "id": "a-560d17104495",
-   "title": "Libya: UN mission urges probe into Benghazi port attacks",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168857",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN Support Mission in Libya (UNSMIL) has called for an independent investigation into attacks carried out at Benghazi port and off the coast of the eastern city on Sunday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:05:02+00:00"
-  },
-  {
-   "id": "a-adad04398c7c",
-   "title": "Heavy fighting in Ituri traps DR Congo Ebola responders: WHO",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168858",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Heavy fighting near a hospital in Ituri province in the Democratic Republic of the Congo (DRC) has disrupted the vital work of Ebola responders and forced emergency teams to take cover for more than 24 hours.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:04:51+00:00"
-  },
-  {
-   "id": "a-105d9547df21",
-   "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "As winter sets in, the Security Council held a high stakes meeting Monday to discuss how Russian attacks on Ukraine's energy grid are leaving civilians without heat, power and water. It will also look at how strikes on Black Sea shipping threaten grain supplies to import-dependent countries far ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:04:39+00:00"
-  },
-  {
-   "id": "a-594602aa3d2e",
-   "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168861",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres on Monday called on Member States to begin discussions on a multilateral framework for managing the risks of artificial intelligence (AI), warning that the technology is driving “the biggest transfer of power in the history of humankind”.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:04:28+00:00"
-  },
-  {
-   "id": "a-d8c6218cc64c",
-   "title": "Gaza war has undone 77 years of human development, UN warns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN deputy chief urged renewed international support for a two-State solution to the Israel-Palestine conflict on Monday, warning that Palestinians continue to face violence, displacement and dire living conditions despite the October 2025 ceasefire in Gaza.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:04:17+00:00"
-  },
-  {
-   "id": "a-e4bc9889ee47",
-   "title": "Supporting Children's Health Using Nuclear Techniques",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/supporting-childrens-health-using-nuclear-techniques",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "From understanding malnutrition to strengthening medical imaging services, nuclear science and technology contribute to improving the health and well-being of children around the world.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:10:39+00:00"
-  },
-  {
-   "id": "a-50a9826a9e9c",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-11-23",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability CVE-2026-134624 N-able Mail Assure (SpamExperts) Server-Side Request Forgery (SSRF) ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-23T23:47:52+00:00"
-  },
-  {
-   "id": "a-56c33df34c1e",
-   "title": "Libya: UN mission urges probe into Benghazi port attacks",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168857",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN Support Mission in Libya (UNSMIL) has called for an independent investigation into attacks carried out at Benghazi port and off the coast of the eastern city on Sunday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-23T23:45:58+00:00"
-  },
-  {
-   "id": "a-3c416c5b8cb4",
-   "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168859",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "As winter sets in, the Security Council held a high stakes meeting Monday to discuss how Russian attacks on Ukraine's energy grid are leaving civilians without heat, power and water. It will also look at how strikes on Black Sea shipping threaten grain supplies to import-dependent countries far ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-23T23:45:57+00:00"
-  },
-  {
-   "id": "a-06661f71bfd4",
-   "title": "Heavy fighting in Ituri traps DR Congo Ebola responders: WHO",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168858",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Heavy fighting near a hospital in Ituri province in the Democratic Republic of the Congo (DRC) has disrupted the vital work of Ebola responders and forced emergency teams to take cover for more than 24 hours.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-23T23:45:57+00:00"
-  },
-  {
-   "id": "a-197c68c9b886",
-   "title": "Gaza war has undone 77 years of human development, UN warns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168862",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN deputy chief urged renewed international support for a two-State solution to the Israel-Palestine conflict on Monday, warning that Palestinians continue to face violence, displacement and dire living conditions despite the October 2025 ceasefire in Gaza.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-23T23:45:56+00:00"
-  },
-  {
-   "id": "a-65eae477ac96",
-   "title": "Conference of the States Parties to the Chemical Weapons Convention opens",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/conference-states-parties-chemical-weapons-convention-opens",
-   "published_date": "2026-11-23",
-   "doc_type": "news",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Conference of the States Parties to the Chemical Weapons Convention opens THE HAGUE, Netherlands—23 November 2026— The Thirty-First Session of the Conference of the States Parties to the Chemical Weapons Convention (CSP-31) opened today in The Hague, bringing together OPCW Member States to assess ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-23T12:03:26+00:00"
-  },
-  {
-   "id": "a-5dca06411abc",
-   "title": "COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168855",
-   "published_date": "2026-11-22",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "COP31 ended on Sunday without a climate pact after negotiators failed to overcome divisions over fossil fuels, bringing two weeks of talks and two days of overtime to a close that UN Secretary-General António Guterres described as a “deeply disappointing” setback.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:05:36+00:00"
-  },
-  {
-   "id": "a-062b99630225",
-   "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-   "published_date": "2026-11-22",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:05:14+00:00"
-  },
-  {
-   "id": "a-af30ac53e989",
-   "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168852",
-   "published_date": "2026-11-22",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "For five years, Zahra cared for an elderly woman in Iran and earned enough to get by. Now back in Herat, western Afghanistan, the 28-year-old trained midwife is unemployed. She lives with her parents and siblings, apart from her six-year-old son, who lives with her ex-husband.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:11:07+00:00"
-  },
-  {
-   "id": "a-582f56c1e568",
-   "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168852",
-   "published_date": "2026-11-22",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "For five years, Zahra cared for an elderly woman in Iran and earned enough to get by. Now back in Herat, western Afghanistan, the 28-year-old trained midwife is unemployed. She lives with her parents and siblings, apart from her six-year-old son, who lives with her ex-husband.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-23T01:28:57+00:00"
-  },
-  {
-   "id": "a-1a4453e940af",
-   "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168834",
-   "published_date": "2026-11-21",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Years of insecurity, violence perpetrated by murderous armed gangs and economic instability, combined with displacement, poor agricultural performance and climate shocks, have left millions of Haitians struggling to meet their food needs.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:11:30+00:00"
-  },
-  {
-   "id": "a-ab135166e6bb",
-   "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168851",
-   "published_date": "2026-11-21",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "When fighting suddenly escalated around Taiz, in southwestern Yemen two months ago, midwife Anisa Fadhl had no time to pack a bag before she fled, leaving behind her home and her clinic. Both were later looted and destroyed.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:11:19+00:00"
-  },
-  {
-   "id": "a-3906e5070bc8",
-   "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168851",
-   "published_date": "2026-11-21",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "When fighting suddenly escalated around Taiz, in southwestern Yemen two months ago, midwife Anisa Fadhl had no time to pack a bag before she fled, leaving behind her home and her clinic. Both were later looted and destroyed.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T10:57:04+00:00"
-  },
-  {
-   "id": "a-c69d1bfe93fb",
-   "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168834",
-   "published_date": "2026-11-21",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Years of insecurity, violence perpetrated by murderous armed gangs and economic instability, combined with displacement, poor agricultural performance and climate shocks, have left millions of Haitians struggling to meet their food needs.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-22T01:05:27+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2232,6 +2231,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-04T20:51:09+00:00",
- "sources_ok": "6/7"
+ "updated_at": "2026-12-05T03:04:06+00:00",
+ "sources_ok": "5/7"
 }
