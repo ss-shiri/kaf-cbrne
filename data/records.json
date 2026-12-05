@@ -3,6 +3,23 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-10318facdf52",
+   "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+   "published_date": "2026-12-05",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T11:40:44+00:00"
+  },
+  {
    "id": "a-74269d52a1a4",
    "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
    "source_name": "UN News",
@@ -1776,6 +1793,24 @@
    "ingested_at": "2026-11-25T19:03:18+00:00"
   },
   {
+   "id": "a-6180ec860e0a",
+   "title": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/11/opening-statement-director-general-thirty-first-session-conference-states",
+   "published_date": "2026-11-24",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Nuclear",
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties Opening Statement by OPCW Director-General Sabrina Dallafior at the Thirty-First Session of the Conference of the States Parties. (Photo: OPCW) Excellencies, distinguished delegates, good ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-05T11:40:45+00:00"
+  },
+  {
    "id": "a-ba815bf45dc3",
    "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
    "source_name": "UN News",
@@ -2014,40 +2049,6 @@
    "ingested_at": "2026-11-24T22:15:16+00:00"
   },
   {
-   "id": "a-6bd87fb2d223",
-   "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168866",
-   "published_date": "2026-11-24",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented ways, fuelling record levels of conflict. ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:10:55+00:00"
-  },
-  {
-   "id": "a-51eeb8b88a31",
-   "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168864",
-   "published_date": "2026-11-24",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres has commended Colombia for progress achieved in the decade since a landmark accord known as the Final Peace Agreement ended more than 50 years of insurgency but stressed the need to fully implement its provisions.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:10:55+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2231,6 +2232,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-05T03:04:06+00:00",
+ "updated_at": "2026-12-05T11:53:45+00:00",
  "sources_ok": "5/7"
 }
