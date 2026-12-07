@@ -3,6 +3,23 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-2243c86a0163",
+   "title": "Guterres: International humanitarian law under serious attack worldwide",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168944",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-07T12:57:04+00:00"
+  },
+  {
    "id": "a-10318facdf52",
    "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
    "source_name": "IAEA",
@@ -2032,23 +2049,6 @@
    "ingested_at": "2026-11-24T22:15:16+00:00"
   },
   {
-   "id": "a-51ea70a4b640",
-   "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-   "published_date": "2026-11-24",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:15:16+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2232,6 +2232,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-07T02:41:50+00:00",
- "sources_ok": "5/7"
+ "updated_at": "2026-12-07T13:11:50+00:00",
+ "sources_ok": "6/7"
 }
