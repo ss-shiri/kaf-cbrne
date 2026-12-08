@@ -1,7 +1,92 @@
 {
- "compiled": "2026-12-07",
+ "compiled": "2026-12-08",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-7f4a074a1a20",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published_date": "2026-12-07",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-08T04:12:56+00:00"
+  },
+  {
+   "id": "a-fca96620e53f",
+   "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168949",
+   "published_date": "2026-12-07",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-08T04:09:00+00:00"
+  },
+  {
+   "id": "a-d1106058e85e",
+   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168950",
+   "published_date": "2026-12-07",
+   "doc_type": "policy",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-08T04:09:00+00:00"
+  },
+  {
+   "id": "a-2ba6c45a8f47",
+   "title": "Live: Myanmar crisis in the spotlight",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168947",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-08T04:09:00+00:00"
+  },
+  {
+   "id": "a-297a9bc0b03e",
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168945",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-08T04:09:00+00:00"
+  },
   {
    "id": "a-2243c86a0163",
    "title": "Guterres: International humanitarian law under serious attack worldwide",
@@ -18,6 +103,23 @@
    "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
    "why_it_matters": "",
    "ingested_at": "2026-12-07T12:57:04+00:00"
+  },
+  {
+   "id": "a-9df57685f856",
+   "title": "‘Paralysed’ Security Council stalls UN chief selection",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168937",
+   "published_date": "2026-12-05",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to select a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-08T04:09:01+00:00"
   },
   {
    "id": "a-10318facdf52",
@@ -1810,6 +1912,23 @@
    "ingested_at": "2026-11-25T19:03:18+00:00"
   },
   {
+   "id": "a-51ea70a4b640",
+   "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+   "published_date": "2026-11-24",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-08T04:12:58+00:00"
+  },
+  {
    "id": "a-6180ec860e0a",
    "title": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties",
    "source_name": "OPCW",
@@ -1928,125 +2047,6 @@
    "summary": "Some 47,000 women and girls were killed by intimate partners or family members in 2025 – five every hour – according to new UN figures published on Tuesday.",
    "why_it_matters": "",
    "ingested_at": "2026-11-25T19:04:06+00:00"
-  },
-  {
-   "id": "a-93099e40c736",
-   "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168864",
-   "published_date": "2026-11-24",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres has commended Colombia for progress achieved in the decade since a landmark accord known as the Final Peace Agreement ended more than 50 years of insurgency but stressed the need to fully implement its provisions.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:03:54+00:00"
-  },
-  {
-   "id": "a-a97489c318f8",
-   "title": "‘Far too much failure’: UN deputy chief’s final call to end violence against women",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168868",
-   "published_date": "2026-11-24",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Deputy Secretary-General Amina Mohammed warned on Tuesday that another woman or girl would be killed by a partner or family member before she finished speaking, as she called for justice for survivors and consequences for perpetrators.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:03:43+00:00"
-  },
-  {
-   "id": "a-00f0b08fe3fa",
-   "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168865",
-   "published_date": "2026-11-24",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Staff from the World Health Organization (WHO) and Ebola responders remain trapped in a hospital in Ituri province, Democratic Republic of the Congo (DRC), as heavy fighting continues in the vicinity, the UN agency said in an update on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:03:43+00:00"
-  },
-  {
-   "id": "a-1447efc81e2a",
-   "title": "Decades of gains against AIDS could unravel as HIV funding dries up",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168869",
-   "published_date": "2026-11-24",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Decades of progress against AIDS, one of the greatest public health achievements in history, could go into reverse as international HIV funding is cut and campaigns against human rights and gender equality gain ground, the UN agency devoted to ending the pandemic warned Tuesday in a new report.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-25T19:03:42+00:00"
-  },
-  {
-   "id": "a-af90782577e6",
-   "title": "AutomationDirect C-More EA9 Programming Software",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-   "published_date": "2026-11-24",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:15:17+00:00"
-  },
-  {
-   "id": "a-71ee4705aab4",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-11-24",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability CVE-2026-132165 Drupal Core Remote Code Execution Vulnerability CVE-2026-132224 ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:15:16+00:00"
-  },
-  {
-   "id": "a-e9cdc69117c8",
-   "title": "Danfoss AK-SM 8xxA Series",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-   "published_date": "2026-11-24",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA <=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-24T22:15:16+00:00"
   },
   {
    "id": "nuc-02",
@@ -2232,6 +2232,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-07T13:11:50+00:00",
+ "updated_at": "2026-12-08T04:24:11+00:00",
  "sources_ok": "6/7"
 }
