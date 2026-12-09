@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-81f71520488d",
+   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168969",
+   "published_date": "2026-12-09",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-09T20:21:53+00:00"
+  },
+  {
+   "id": "a-14f4fb147032",
+   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168966",
+   "published_date": "2026-12-09",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-09T20:21:53+00:00"
+  },
+  {
    "id": "a-c4ca3b44cbe5",
    "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
    "source_name": "UN News",
@@ -222,6 +256,23 @@
    "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
    "why_it_matters": "",
    "ingested_at": "2026-12-08T17:57:52+00:00"
+  },
+  {
+   "id": "a-1d9d6386ca81",
+   "title": "Guterres: International humanitarian law under serious attack worldwide",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-09T20:22:07+00:00"
   },
   {
    "id": "a-fdb6e39ae0f4",
@@ -1946,6 +1997,23 @@
    "ingested_at": "2026-11-26T16:40:20+00:00"
   },
   {
+   "id": "a-45543530ccf8",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-11-25",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-09T20:25:42+00:00"
+  },
+  {
    "id": "a-2f514ee2dcae",
    "title": "OPCW takes key step towards designation of laboratories for biotoxin analysis",
    "source_name": "OPCW",
@@ -1979,74 +2047,6 @@
    "summary": "OPCW honours victims of chemical weapons at Conference of the States Parties A wreath-laying ceremony and a minute of silence invited participants to reflect on those who have lost their lives or continue to suffer the consequences of chemical weapons use. (Photo: OPCW) THE HAGUE, Netherlands, 25 ...",
    "why_it_matters": "",
    "ingested_at": "2026-12-09T03:30:51+00:00"
-  },
-  {
-   "id": "a-b0a1fab058a4",
-   "title": "IAEA Publications: Nuclear Knowledge at Your Fingertips",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/iaea-publications-nuclear-knowledge-at-your-fingertips",
-   "published_date": "2026-11-25",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-09T03:30:50+00:00"
-  },
-  {
-   "id": "a-ecd9ac2bd38d",
-   "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168874",
-   "published_date": "2026-11-25",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Millions of people in Somalia still face severe food shortages and malnutrition despite the reduced risk of famine in Baidoa, global food security experts warned on Wednesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-29T17:34:48+00:00"
-  },
-  {
-   "id": "a-dc9294b26d40",
-   "title": "Gisèle Pelicot’s son: ‘Not being violent is the bare minimum’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168876",
-   "published_date": "2026-11-25",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Two years after the Mazan rape trial, David Pelicot has decided to put his name to the fight against sexual violence – and to confront what he calls the silence of men.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-29T17:34:37+00:00"
-  },
-  {
-   "id": "a-ef87bccbcc7a",
-   "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-   "published_date": "2026-11-25",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a tent.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-29T17:34:26+00:00"
   },
   {
    "id": "nuc-02",
@@ -2232,6 +2232,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-09T03:54:49+00:00",
+ "updated_at": "2026-12-09T20:39:08+00:00",
  "sources_ok": "6/7"
 }
