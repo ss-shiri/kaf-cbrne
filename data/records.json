@@ -1,7 +1,109 @@
 {
- "compiled": "2026-12-09",
+ "compiled": "2026-12-10",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-6727ce2679a3",
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-09",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:21:26+00:00"
+  },
+  {
+   "id": "a-2d737c51dab8",
+   "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168964",
+   "published_date": "2026-12-09",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:32+00:00"
+  },
+  {
+   "id": "a-f1afba1bf941",
+   "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168967",
+   "published_date": "2026-12-09",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:31+00:00"
+  },
+  {
+   "id": "a-3fad16d69044",
+   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168965",
+   "published_date": "2026-12-09",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:31+00:00"
+  },
+  {
+   "id": "a-09b0881f3351",
+   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168971",
+   "published_date": "2026-12-09",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:30+00:00"
+  },
+  {
+   "id": "a-8c2270da80c6",
+   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168970",
+   "published_date": "2026-12-09",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:30+00:00"
+  },
   {
    "id": "a-81f71520488d",
    "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
@@ -35,6 +137,142 @@
    "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
    "why_it_matters": "",
    "ingested_at": "2026-12-09T20:21:53+00:00"
+  },
+  {
+   "id": "a-ae17d9a973cc",
+   "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+   "published_date": "2026-12-08",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:18:51+00:00"
+  },
+  {
+   "id": "a-3fc1fb16677a",
+   "title": "Aiming Higher initiative increases education opportunities for young refugees",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+   "published_date": "2026-12-08",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:18:40+00:00"
+  },
+  {
+   "id": "a-814964d62b5b",
+   "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+   "published_date": "2026-12-08",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:18:29+00:00"
+  },
+  {
+   "id": "a-b1e75e4a096e",
+   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+   "published_date": "2026-12-08",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:18:18+00:00"
+  },
+  {
+   "id": "a-3d49bdd2318a",
+   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+   "published_date": "2026-12-08",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and how best to fight the growing scourge.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:18:06+00:00"
+  },
+  {
+   "id": "a-f98894776670",
+   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+   "published_date": "2026-12-08",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:55+00:00"
+  },
+  {
+   "id": "a-daae7b7553ed",
+   "title": "Nearly 4 million Syrians return home two years after political transition",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+   "published_date": "2026-12-08",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:44+00:00"
+  },
+  {
+   "id": "a-f448458d8a5d",
+   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168963",
+   "published_date": "2026-12-08",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA) told journalists in New York on Tuesday, briefing from the ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:17:32+00:00"
   },
   {
    "id": "a-c4ca3b44cbe5",
@@ -258,6 +496,125 @@
    "ingested_at": "2026-12-08T17:57:52+00:00"
   },
   {
+   "id": "a-8a8dd8ae5344",
+   "title": "Humanitarians seek $37 billion for aid operations in 2027",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+   "published_date": "2026-12-07",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:20:18+00:00"
+  },
+  {
+   "id": "a-8faee36ccf6f",
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:19:56+00:00"
+  },
+  {
+   "id": "a-5df90e243076",
+   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:19:45+00:00"
+  },
+  {
+   "id": "a-00041c9260ab",
+   "title": "Live: Myanmar crisis in the spotlight",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:19:34+00:00"
+  },
+  {
+   "id": "a-3dff625eeeae",
+   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+   "published_date": "2026-12-07",
+   "doc_type": "policy",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:19:23+00:00"
+  },
+  {
+   "id": "a-95ea38c2246f",
+   "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+   "published_date": "2026-12-07",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:19:13+00:00"
+  },
+  {
+   "id": "a-415c89dabd70",
+   "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+   "published_date": "2026-12-07",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:19:02+00:00"
+  },
+  {
    "id": "a-1d9d6386ca81",
    "title": "Guterres: International humanitarian law under serious attack worldwide",
    "source_name": "UN News",
@@ -393,6 +750,91 @@
    "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
    "why_it_matters": "",
    "ingested_at": "2026-12-07T12:57:04+00:00"
+  },
+  {
+   "id": "a-7a2bc9556177",
+   "title": "Deadly fighting derails Ebola response in DR Congo",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+   "published_date": "2026-12-06",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:20:52+00:00"
+  },
+  {
+   "id": "a-870ffd8c3408",
+   "title": "When harmony crosses borders",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+   "published_date": "2026-12-06",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:20:41+00:00"
+  },
+  {
+   "id": "a-0caec308a769",
+   "title": "Malawi: From surviving child marriage to running a business",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
+   "published_date": "2026-12-06",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:20:29+00:00"
+  },
+  {
+   "id": "a-a8261d907592",
+   "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+   "published_date": "2026-12-05",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:21:14+00:00"
+  },
+  {
+   "id": "a-b8fdde08f61b",
+   "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+   "published_date": "2026-12-05",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-10T09:21:03+00:00"
   },
   {
    "id": "a-17434e62070c",
@@ -1606,449 +2048,6 @@
    "ingested_at": "2026-12-01T15:22:49+00:00"
   },
   {
-   "id": "a-c16792b6969b",
-   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168896",
-   "published_date": "2026-11-29",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-29T23:52:33+00:00"
-  },
-  {
-   "id": "a-0941ae54f557",
-   "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168892",
-   "published_date": "2026-11-29",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-29T17:33:49+00:00"
-  },
-  {
-   "id": "a-78f6d4c0dc26",
-   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-   "published_date": "2026-11-28",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:23:11+00:00"
-  },
-  {
-   "id": "a-5ebc48344e23",
-   "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-   "published_date": "2026-11-28",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:22:59+00:00"
-  },
-  {
-   "id": "a-50f5752dc614",
-   "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168895",
-   "published_date": "2026-11-28",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-29T17:33:49+00:00"
-  },
-  {
-   "id": "a-05eff5ba520c",
-   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168881",
-   "published_date": "2026-11-28",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-28T23:30:11+00:00"
-  },
-  {
-   "id": "a-f6725fe35a11",
-   "title": "Putting survivors at the centre of gender-based violence services",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168885",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Reaching out for help can be an enormous step for survivors of gender-based violence (GBV), and what happens after walking through the doors of a support service can shape the path towards recovery and safety",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:23:56+00:00"
-  },
-  {
-   "id": "a-38c41a93f0e4",
-   "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a decade of captivity and rape at the hands of Boko Haram militia.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:23:45+00:00"
-  },
-  {
-   "id": "a-7866375cf0a7",
-   "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:23:34+00:00"
-  },
-  {
-   "id": "a-5a44f530ee1f",
-   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:23:22+00:00"
-  },
-  {
-   "id": "a-20c12efbfe0f",
-   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168894",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-29T17:33:50+00:00"
-  },
-  {
-   "id": "a-5c1439745009",
-   "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168893",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-28T23:30:12+00:00"
-  },
-  {
-   "id": "a-d54bdc7db7f4",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-11-27",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-28T03:14:52+00:00"
-  },
-  {
-   "id": "a-c646a3236061",
-   "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168888",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a decade of captivity and rape at the hands of Boko Haram militia.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-28T03:11:05+00:00"
-  },
-  {
-   "id": "a-4f92f181444c",
-   "title": "Putting survivors at the centre of gender-based violence services",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168885",
-   "published_date": "2026-11-27",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Reaching out for help can be an enormous step for survivors of gender-based violence (GBV), and what happens after walking through the doors of a support service can shape the path towards recovery and safety",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-28T03:11:05+00:00"
-  },
-  {
-   "id": "a-d16b4d1320ed",
-   "title": "Maritime trade stagnates amid geopolitical uncertainty",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
-   "published_date": "2026-11-26",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:24:18+00:00"
-  },
-  {
-   "id": "a-777d2895389c",
-   "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
-   "published_date": "2026-11-26",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:24:06+00:00"
-  },
-  {
-   "id": "a-2739419495be",
-   "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-   "published_date": "2026-11-26",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "United Nations peacekeepers in the Democratic Republic of the Congo (DRC) have stepped up efforts to protect civilians in Ebola-hit Ituri province following renewed armed clashes in Djugu territory.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:14:10+00:00"
-  },
-  {
-   "id": "a-d546e750f724",
-   "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-377-iaea-director-general-statement-on-situation-in-ukraine",
-   "published_date": "2026-11-26",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-27T01:36:00+00:00"
-  },
-  {
-   "id": "a-79aab2405404",
-   "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168883",
-   "published_date": "2026-11-26",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "United Nations peacekeepers in the Democratic Republic of the Congo (DRC) have stepped up efforts to protect civilians in Ebola-hit Ituri province following renewed armed clashes in Djugu territory.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-26T16:40:45+00:00"
-  },
-  {
-   "id": "a-653ca1636d2c",
-   "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168878",
-   "published_date": "2026-11-26",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-26T16:40:44+00:00"
-  },
-  {
-   "id": "a-32bca43dc5f2",
-   "title": "Maritime trade stagnates amid geopolitical uncertainty",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168884",
-   "published_date": "2026-11-26",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-26T16:40:44+00:00"
-  },
-  {
-   "id": "a-81e055a32fd5",
-   "title": "IAEA Visitor Centre Launches Pilot Programme for High Schools",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/iaea-visitor-centre-launches-pilot-programme-for-high-schools",
-   "published_date": "2026-11-26",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-26T16:40:20+00:00"
-  },
-  {
-   "id": "a-45543530ccf8",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-11-25",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-09T20:25:42+00:00"
-  },
-  {
-   "id": "a-2f514ee2dcae",
-   "title": "OPCW takes key step towards designation of laboratories for biotoxin analysis",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/opcw-takes-key-step-towards-designation-laboratories-biotoxin-analysis",
-   "published_date": "2026-11-25",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Nuclear",
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "OPCW takes key step towards designation of laboratories for biotoxin analysis The OPCW Conference of the States Parties adopted a decision on the designation of laboratories capable of analysing authentic samples for the presence of biotoxins, as well as guidelines for conducting the relevant ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-09T03:30:51+00:00"
-  },
-  {
-   "id": "a-4410cccf779d",
-   "title": "OPCW honours victims of chemical weapons at Conference of the States Parties",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/11/opcw-honours-victims-chemical-weapons-conference-states-parties",
-   "published_date": "2026-11-25",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "OPCW honours victims of chemical weapons at Conference of the States Parties A wreath-laying ceremony and a minute of silence invited participants to reflect on those who have lost their lives or continue to suffer the consequences of chemical weapons use. (Photo: OPCW) THE HAGUE, Netherlands, 25 ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-09T03:30:51+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2232,6 +2231,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-09T20:39:08+00:00",
+ "updated_at": "2026-12-10T09:33:31+00:00",
  "sources_ok": "6/7"
 }
