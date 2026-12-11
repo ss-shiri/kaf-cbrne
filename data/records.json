@@ -1,7 +1,245 @@
 {
- "compiled": "2026-12-10",
+ "compiled": "2026-12-11",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-884f6d41d403",
+   "title": "Dynon SkyView HDX EFIS",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:19+00:00"
+  },
+  {
+   "id": "a-3f6e0ab5f312",
+   "title": "Sungrow Logger1000A",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:19+00:00"
+  },
+  {
+   "id": "a-160b0b130066",
+   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+   "published_date": "2026-12-10",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:19+00:00"
+  },
+  {
+   "id": "a-bc38cc74e4ed",
+   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max <=5.9.0, ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:19+00:00"
+  },
+  {
+   "id": "a-bdaafb40f68c",
+   "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+   "published_date": "2026-12-10",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:19+00:00"
+  },
+  {
+   "id": "a-688a32254709",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-10",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:18+00:00"
+  },
+  {
+   "id": "a-76e2944cd86f",
+   "title": "Systerel S2OPC",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+   "published_date": "2026-12-10",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:18+00:00"
+  },
+  {
+   "id": "a-742b62ec2da2",
+   "title": "Sunhillo Sureline",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+   "published_date": "2026-12-10",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-2026-112350, ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:18+00:00"
+  },
+  {
+   "id": "a-9d6685fb4e0e",
+   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+   "published_date": "2026-12-10",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:42:18+00:00"
+  },
+  {
+   "id": "a-df196c9368af",
+   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168983",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:38:19+00:00"
+  },
+  {
+   "id": "a-09d33af57730",
+   "title": "Security Council LIVE: Afghanistan in the spotlight",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168975",
+   "published_date": "2026-12-10",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society on the current ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:38:19+00:00"
+  },
+  {
+   "id": "a-6b11e9c576ed",
+   "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+   "published_date": "2026-12-10",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:37:39+00:00"
+  },
+  {
+   "id": "a-58a19e33e8ed",
+   "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:37:39+00:00"
+  },
+  {
+   "id": "a-968f0c29b1c5",
+   "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T05:37:39+00:00"
+  },
   {
    "id": "a-6727ce2679a3",
    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
@@ -1809,245 +2047,6 @@
    "ingested_at": "2026-12-04T20:34:52+00:00"
   },
   {
-   "id": "a-c1d05bf362cd",
-   "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168900",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:22:48+00:00"
-  },
-  {
-   "id": "a-79b418c66bc2",
-   "title": "Access is key to ending AIDS, UN warns, in call to action",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168904",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:22:47+00:00"
-  },
-  {
-   "id": "a-51cfab1d0e6d",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-11-30",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:17:52+00:00"
-  },
-  {
-   "id": "a-74337ce2580a",
-   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-   "published_date": "2026-11-30",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:17:52+00:00"
-  },
-  {
-   "id": "a-e76c31442815",
-   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168897",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:13:58+00:00"
-  },
-  {
-   "id": "a-12bec3e28628",
-   "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168903",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:13:57+00:00"
-  },
-  {
-   "id": "a-30e11a24e179",
-   "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168899",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:13:57+00:00"
-  },
-  {
-   "id": "a-0616a7d960ad",
-   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168898",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:13:57+00:00"
-  },
-  {
-   "id": "a-35eb6143115a",
-   "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168905",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:13:56+00:00"
-  },
-  {
-   "id": "a-4237a9ea92ac",
-   "title": "IAEA Follow-up Mission Reviews Finland’s Nuclear and Radiation Safety Framework and Radioactive Waste Management",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-follow-up-mission-reviews-finlands-nuclear-and-radiation-safety-framework-and-radioactive-waste-management",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear",
-    "Radiological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:13:39+00:00"
-  },
-  {
-   "id": "a-495408304d99",
-   "title": "IAEA Symposium to Explore Latest Advances in Nuclear Energy Research and Development",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/iaea-symposium-to-explore-latest-advances-in-nuclear-energy-research-and-development",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "The latest developments in nuclear energy research and development (R&D) will be in the spotlight this week at the International Symposium on Nuclear Energy R&D: Advancements and Trends 2026.",
-   "why_it_matters": "",
-   "ingested_at": "2026-11-30T22:13:39+00:00"
-  },
-  {
-   "id": "a-e65dbe2f612c",
-   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
-   "published_date": "2026-11-29",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:53:18+00:00"
-  },
-  {
-   "id": "a-c7f2fcf68979",
-   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-   "published_date": "2026-11-29",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:35:47+00:00"
-  },
-  {
-   "id": "a-d1ac679cf450",
-   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/11/1168890",
-   "published_date": "2026-11-29",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:22:49+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2231,6 +2230,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-10T09:33:31+00:00",
+ "updated_at": "2026-12-11T05:54:51+00:00",
  "sources_ok": "6/7"
 }
