@@ -3,6 +3,125 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-5121ceb4dbb9",
+   "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
+   "source_name": "CDC Newsroom",
+   "source_url": "https://www.cdc.gov/media/releases/2026/cdc-director-dr-erica-schwartz-adopts-national-definition-for-measles-associated-deaths.html",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T23:10:51+00:00"
+  },
+  {
+   "id": "a-ba9e8fc95f08",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published_date": "2026-12-11",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T23:10:45+00:00"
+  },
+  {
+   "id": "a-1ccab0c04613",
+   "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW) The Kingdom of Belgium has contributed EUR 280,000 to the Trust Fund for ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T23:06:51+00:00"
+  },
+  {
+   "id": "a-06a5c6f2bcd6",
+   "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T23:06:50+00:00"
+  },
+  {
+   "id": "a-d5b7f9cf51dc",
+   "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T23:06:50+00:00"
+  },
+  {
+   "id": "a-0538a1dbafac",
+   "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T23:06:50+00:00"
+  },
+  {
+   "id": "a-ce6e4da2bbf1",
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "published_date": "2026-12-10",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-11T23:10:47+00:00"
+  },
+  {
    "id": "a-884f6d41d403",
    "title": "Dynon SkyView HDX EFIS",
    "source_name": "CISA Advisories",
@@ -1928,125 +2047,6 @@
    "ingested_at": "2026-12-01T15:22:12+00:00"
   },
   {
-   "id": "a-31a78f0f1166",
-   "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:52:33+00:00"
-  },
-  {
-   "id": "a-976d76703039",
-   "title": "Access is key to ending AIDS, UN warns, in call to action",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:52:12+00:00"
-  },
-  {
-   "id": "a-ff313a065a29",
-   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:35:36+00:00"
-  },
-  {
-   "id": "a-53eeaa4ee59c",
-   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:35:25+00:00"
-  },
-  {
-   "id": "a-dc111f53bc7a",
-   "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:35:14+00:00"
-  },
-  {
-   "id": "a-815825776f86",
-   "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:35:03+00:00"
-  },
-  {
-   "id": "a-465a577d2057",
-   "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-   "published_date": "2026-11-30",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:34:52+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2230,6 +2230,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-11T05:54:51+00:00",
+ "updated_at": "2026-12-11T23:25:08+00:00",
  "sources_ok": "6/7"
 }
