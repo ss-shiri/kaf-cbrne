@@ -1,7 +1,58 @@
 {
- "compiled": "2026-12-11",
+ "compiled": "2026-12-12",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-91280109cd56",
+   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168993",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-12T14:21:25+00:00"
+  },
+  {
+   "id": "a-60bbbb75b755",
+   "title": "Security Council LIVE: Syria’s fragile progress",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168990",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-12T14:21:25+00:00"
+  },
+  {
+   "id": "a-8bbddd1e1e31",
+   "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168985",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-12T14:21:25+00:00"
+  },
   {
    "id": "a-5121ceb4dbb9",
    "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
@@ -1994,59 +2045,6 @@
    "ingested_at": "2026-12-01T15:22:12+00:00"
   },
   {
-   "id": "a-762fb6c2f03a",
-   "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-international-laboratories-confirm-marine-monitoring-data-reported-by-japan-under-additional-measures",
-   "published_date": "2026-12-01",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:22:12+00:00"
-  },
-  {
-   "id": "a-c80a034ab564",
-   "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/iaea-and-urenco-renew-partnership-on-workforce-development-with-total-contributions-exceeding-eur1-million",
-   "published_date": "2026-12-01",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:22:12+00:00"
-  },
-  {
-   "id": "a-f076f35c016e",
-   "title": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/12/opcw-launches-guidelines-prevent-misuse-chemicals-across-global-supply",
-   "published_date": "2026-12-01",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Nuclear",
-    "Chemical",
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains THE HAGUE, Netherlands— 1 December Year —The Organisation for the Prohibition of Chemical Weapons (OPCW) launched the Indicative Guidelines on Know Your Customer (KYC) in the Chemical Supply Chain , providing ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-01T15:22:12+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2230,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-11T23:25:08+00:00",
+ "updated_at": "2026-12-12T14:38:29+00:00",
  "sources_ok": "6/7"
 }
