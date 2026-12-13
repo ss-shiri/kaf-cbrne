@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-ba0fed37bc70",
+   "title": "Treating malnutrition, one child at a time in central Haiti",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168986",
+   "published_date": "2026-12-13",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-13T21:10:08+00:00"
+  },
+  {
+   "id": "a-4822d5240c6b",
+   "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168994",
+   "published_date": "2026-12-12",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-13T21:10:08+00:00"
+  },
+  {
    "id": "a-abf0d577ed10",
    "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
    "source_name": "UN News",
@@ -18,6 +52,40 @@
    "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
    "why_it_matters": "",
    "ingested_at": "2026-12-13T05:52:59+00:00"
+  },
+  {
+   "id": "a-72c1f5c86724",
+   "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-13T21:10:33+00:00"
+  },
+  {
+   "id": "a-85bc78e936b7",
+   "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-13T21:10:22+00:00"
   },
   {
    "id": "a-83dfb9de7442",
@@ -222,6 +290,57 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-11T23:06:50+00:00"
+  },
+  {
+   "id": "a-78123553b443",
+   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-13T21:11:06+00:00"
+  },
+  {
+   "id": "a-ac31446e6928",
+   "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-13T21:10:55+00:00"
+  },
+  {
+   "id": "a-94091b6778da",
+   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-13T21:10:44+00:00"
   },
   {
    "id": "a-e2af3c212fcb",
@@ -1925,126 +2044,6 @@
    "ingested_at": "2026-12-04T20:34:37+00:00"
   },
   {
-   "id": "a-c17295698281",
-   "title": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/speeches-statements/2026/11/opening-statement-director-general-sabrina-dallafior",
-   "published_date": "2026-12-03",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Nuclear",
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties kviray Thu 03/12/2026 - 10:18 Opening Statement by OPCW Director-General Sabrina Dallafior Excellencies, distinguished delegates, good morning and welcome to the Thirty-First ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:34:20+00:00"
-  },
-  {
-   "id": "a-92e97d1a79d0",
-   "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
-   "published_date": "2026-12-03",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-04T20:34:18+00:00"
-  },
-  {
-   "id": "a-cd4b81ed74a5",
-   "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-   "published_date": "2026-12-02",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:50:42+00:00"
-  },
-  {
-   "id": "a-cb57d96fac5e",
-   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-   "published_date": "2026-12-02",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:50:31+00:00"
-  },
-  {
-   "id": "a-312a8b993688",
-   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-   "published_date": "2026-12-02",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:50:20+00:00"
-  },
-  {
-   "id": "a-02ffe159ca0e",
-   "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-   "published_date": "2026-12-02",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:50:09+00:00"
-  },
-  {
-   "id": "a-12cf93763115",
-   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-   "published_date": "2026-12-02",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:49:58+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2227,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-13T06:03:49+00:00",
+ "updated_at": "2026-12-13T21:28:46+00:00",
  "sources_ok": "6/7"
 }
