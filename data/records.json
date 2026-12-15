@@ -1,7 +1,58 @@
 {
- "compiled": "2026-12-14",
+ "compiled": "2026-12-15",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-4f33b07d8923",
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+   "published_date": "2026-12-14",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-15T11:54:58+00:00"
+  },
+  {
+   "id": "a-178ca6322fef",
+   "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-15T11:54:36+00:00"
+  },
+  {
+   "id": "a-9a58e8ff539b",
+   "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-15T11:54:36+00:00"
+  },
   {
    "id": "a-c45dadd79ef8",
    "title": "Serbia: UN official calls for investigation after deadly blast",
@@ -1925,6 +1976,23 @@
    "ingested_at": "2026-12-04T20:34:18+00:00"
   },
   {
+   "id": "a-e6ef3d910120",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published_date": "2026-12-03",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-15T11:55:00+00:00"
+  },
+  {
    "id": "a-c17295698281",
    "title": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties",
    "source_name": "OPCW",
@@ -1975,74 +2043,6 @@
    "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
    "why_it_matters": "",
    "ingested_at": "2026-12-08T17:58:09+00:00"
-  },
-  {
-   "id": "a-c347082a6e7f",
-   "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-   "published_date": "2026-12-03",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a high-level open debate ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:58:04+00:00"
-  },
-  {
-   "id": "a-5cc134231a62",
-   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-   "published_date": "2026-12-03",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:57:59+00:00"
-  },
-  {
-   "id": "a-938203f00c29",
-   "title": "New plan centres persons with disabilities at heart of aid response",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-   "published_date": "2026-12-03",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:49:35+00:00"
-  },
-  {
-   "id": "a-434346d4503b",
-   "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168922",
-   "published_date": "2026-12-03",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-05T02:49:25+00:00"
   },
   {
    "id": "nuc-02",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-14T13:43:21+00:00",
- "sources_ok": "6/7"
+ "updated_at": "2026-12-15T12:03:41+00:00",
+ "sources_ok": "5/7"
 }
