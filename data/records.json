@@ -3,6 +3,261 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-d1a065f8d538",
+   "title": "Crebri Technologies ERP",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-0d5fb87993eb",
+   "title": "Tenda Technology Co. HG15",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-3cc5c427016b",
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-569ef7ea48ff",
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-f355e5f93345",
+   "title": "OFFIS DCMTK",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-d068db26d026",
+   "title": "Netis Systems MW5360",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-1b6e20d04a0e",
+   "title": "Oxford Instruments Imaris Viewer",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-190d970ccf61",
+   "title": "LPD-MAX LPD-503",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:42+00:00"
+  },
+  {
+   "id": "a-59eaed55c565",
+   "title": "Inductive Automation Ignition",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:41+00:00"
+  },
+  {
+   "id": "a-3e97d1994c4e",
+   "title": "Lantronix Inc. EDS5000",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:41+00:00"
+  },
+  {
+   "id": "a-819b0de1a348",
+   "title": "DPS Telecom NetGuardian832-G5",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:39:41+00:00"
+  },
+  {
+   "id": "a-ce92f5552af0",
+   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169019",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:37:51+00:00"
+  },
+  {
+   "id": "a-9201eb122c79",
+   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169020",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:37:51+00:00"
+  },
+  {
+   "id": "a-366395d0639a",
+   "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:37:37+00:00"
+  },
+  {
+   "id": "a-2dc3879eb5ae",
+   "title": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/11/countries-advance-efforts-uphold-chemical-weapons-ban-annual-national",
+   "published_date": "2026-12-17",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW) THE HAGUE, Netherlands— 20 November 2026 — More than 200 ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-17T19:37:37+00:00"
+  },
+  {
    "id": "a-57f6eb3d6d3b",
    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
    "source_name": "CISA Advisories",
@@ -1790,261 +2045,6 @@
    "ingested_at": "2026-12-11T05:38:19+00:00"
   },
   {
-   "id": "a-6b11e9c576ed",
-   "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
-   "published_date": "2026-12-10",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:37:39+00:00"
-  },
-  {
-   "id": "a-58a19e33e8ed",
-   "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:37:39+00:00"
-  },
-  {
-   "id": "a-968f0c29b1c5",
-   "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:37:39+00:00"
-  },
-  {
-   "id": "a-1e01ebfb3b02",
-   "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:54:14+00:00"
-  },
-  {
-   "id": "a-c7e69dc0ea92",
-   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:54:09+00:00"
-  },
-  {
-   "id": "a-bc054218375f",
-   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-   "published_date": "2026-12-09",
-   "doc_type": "outbreak news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:54:03+00:00"
-  },
-  {
-   "id": "a-9d6ff77cec3b",
-   "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:57+00:00"
-  },
-  {
-   "id": "a-37c0842b188d",
-   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:51+00:00"
-  },
-  {
-   "id": "a-0ad92ff15e52",
-   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:45+00:00"
-  },
-  {
-   "id": "a-d16e150e4d77",
-   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:39+00:00"
-  },
-  {
-   "id": "a-6727ce2679a3",
-   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-12-09",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:21:26+00:00"
-  },
-  {
-   "id": "a-2d737c51dab8",
-   "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168964",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:17:32+00:00"
-  },
-  {
-   "id": "a-f1afba1bf941",
-   "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168967",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:17:31+00:00"
-  },
-  {
-   "id": "a-3fad16d69044",
-   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168965",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:17:31+00:00"
-  },
-  {
-   "id": "a-09b0881f3351",
-   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168971",
-   "published_date": "2026-12-09",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:17:30+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-17T12:54:39+00:00",
+ "updated_at": "2026-12-17T19:52:08+00:00",
  "sources_ok": "6/7"
 }
