@@ -1,7 +1,262 @@
 {
- "compiled": "2026-12-16",
+ "compiled": "2026-12-17",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-57f6eb3d6d3b",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-16",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:50+00:00"
+  },
+  {
+   "id": "a-91f748dda5eb",
+   "title": "Security Council LIVE: How do we make peace last?",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169013",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:53+00:00"
+  },
+  {
+   "id": "a-fd451456835c",
+   "title": "Ukraine: War and cold forced nearly 4 million to flee",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169012",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:53+00:00"
+  },
+  {
+   "id": "a-bfe0e91c7107",
+   "title": "Bhutan certified malaria-free by WHO",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169011",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:53+00:00"
+  },
+  {
+   "id": "a-12c30abc71c0",
+   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169017",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:52+00:00"
+  },
+  {
+   "id": "a-8b1afe9a311a",
+   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169016",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:52+00:00"
+  },
+  {
+   "id": "a-7b863d878d13",
+   "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169015",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:52+00:00"
+  },
+  {
+   "id": "a-a0d6f4c02d08",
+   "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169018",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:51+00:00"
+  },
+  {
+   "id": "a-3cd635d3b4d2",
+   "title": "Child homicide rates in Latin America and Caribbean triple global average",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:17+00:00"
+  },
+  {
+   "id": "a-d123c9cbe927",
+   "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:11+00:00"
+  },
+  {
+   "id": "a-9ea38cf60ce2",
+   "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:06+00:00"
+  },
+  {
+   "id": "a-5f82dafc9328",
+   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:00+00:00"
+  },
+  {
+   "id": "a-9344425d7a8d",
+   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169008",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:54+00:00"
+  },
+  {
+   "id": "a-9a55c9b4787e",
+   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169009",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:53+00:00"
+  },
+  {
+   "id": "a-b79f84378d63",
+   "title": "Cuba facing its ‘most difficult year’ in decades",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169010",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:53:53+00:00"
+  },
   {
    "id": "a-8b848032f2a5",
    "title": "Siemens SIMATIC S7 PLCs Web Server",
@@ -413,6 +668,125 @@
    "ingested_at": "2026-12-16T05:46:15+00:00"
   },
   {
+   "id": "a-44fc4e6a7f0e",
+   "title": "Serbia: UN official calls for investigation after deadly blast",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Explosives"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:55+00:00"
+  },
+  {
+   "id": "a-ed0e8df92d4d",
+   "title": "El Niño threatens more than 2 million children in Burundi",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:50+00:00"
+  },
+  {
+   "id": "a-2cdfa7fd3c30",
+   "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:44+00:00"
+  },
+  {
+   "id": "a-f0a08aed2abd",
+   "title": "Security Council LIVE: Ukraine under fire",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+   "published_date": "2026-12-14",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:38+00:00"
+  },
+  {
+   "id": "a-156ea82db9bb",
+   "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the world and the future of the Organization.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:32+00:00"
+  },
+  {
+   "id": "a-f18169dfe464",
+   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:27+00:00"
+  },
+  {
+   "id": "a-17aeae3d2c29",
+   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+   "published_date": "2026-12-14",
+   "doc_type": "news",
+   "domain_tags": [
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:54:22+00:00"
+  },
+  {
    "id": "a-4f33b07d8923",
    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
    "source_name": "CISA Advisories",
@@ -515,6 +889,23 @@
    "ingested_at": "2026-12-14T13:26:27+00:00"
   },
   {
+   "id": "a-767c3f097cdc",
+   "title": "Treating malnutrition, one child at a time in central Haiti",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+   "published_date": "2026-12-13",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:01+00:00"
+  },
+  {
    "id": "a-ba0fed37bc70",
    "title": "Treating malnutrition, one child at a time in central Haiti",
    "source_name": "UN News",
@@ -530,6 +921,40 @@
    "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
    "why_it_matters": "",
    "ingested_at": "2026-12-13T21:10:08+00:00"
+  },
+  {
+   "id": "a-c01fdad1a1d8",
+   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+   "published_date": "2026-12-12",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:12+00:00"
+  },
+  {
+   "id": "a-2ac1a07c4033",
+   "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
+   "published_date": "2026-12-12",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:07+00:00"
   },
   {
    "id": "a-4822d5240c6b",
@@ -564,6 +989,74 @@
    "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
    "why_it_matters": "",
    "ingested_at": "2026-12-13T05:52:59+00:00"
+  },
+  {
+   "id": "a-86cdb7349163",
+   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+   "published_date": "2026-12-11",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:36+00:00"
+  },
+  {
+   "id": "a-279a355af82d",
+   "title": "Security Council LIVE: Syria’s fragile progress",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:30+00:00"
+  },
+  {
+   "id": "a-da0b896269cd",
+   "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:24+00:00"
+  },
+  {
+   "id": "a-5d1c5fe67cd1",
+   "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-16T23:55:18+00:00"
   },
   {
    "id": "a-2aeb34ca597e",
@@ -1552,499 +2045,6 @@
    "ingested_at": "2026-12-13T05:54:19+00:00"
   },
   {
-   "id": "a-ae17d9a973cc",
-   "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:18:51+00:00"
-  },
-  {
-   "id": "a-3fc1fb16677a",
-   "title": "Aiming Higher initiative increases education opportunities for young refugees",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:18:40+00:00"
-  },
-  {
-   "id": "a-814964d62b5b",
-   "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:18:29+00:00"
-  },
-  {
-   "id": "a-b1e75e4a096e",
-   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:18:18+00:00"
-  },
-  {
-   "id": "a-3d49bdd2318a",
-   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
-   "published_date": "2026-12-08",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and how best to fight the growing scourge.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:18:06+00:00"
-  },
-  {
-   "id": "a-f98894776670",
-   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-   "published_date": "2026-12-08",
-   "doc_type": "outbreak news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:17:55+00:00"
-  },
-  {
-   "id": "a-daae7b7553ed",
-   "title": "Nearly 4 million Syrians return home two years after political transition",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:17:44+00:00"
-  },
-  {
-   "id": "a-f448458d8a5d",
-   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168963",
-   "published_date": "2026-12-08",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA) told journalists in New York on Tuesday, briefing from the ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:17:32+00:00"
-  },
-  {
-   "id": "a-c4ca3b44cbe5",
-   "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168962",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-09T03:31:06+00:00"
-  },
-  {
-   "id": "a-5bddcca98066",
-   "title": "Siemens Mendix OIDC Provider",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-882ed3344c3d",
-   "title": "CISA Malcolm",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-ebc77fc87ba1",
-   "title": "Hitachi Energy RTU500 series CMU",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-fed133dd79d7",
-   "title": "Siemens Desigo CC, Siveillance Control",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-f15d2cee5b4e",
-   "title": "CEFALY Connected",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-17a5720c222e",
-   "title": "Siemens Industrial Edge Management Pro/Virtual",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-5414c6b96bc6",
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-700b2afdce96",
-   "title": "Siemens Mendix Runtime",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-9513d8e373f0",
-   "title": "Siemens Industrial Edge",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-   "published_date": "2026-12-08",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:59:53+00:00"
-  },
-  {
-   "id": "a-027b749edf13",
-   "title": "Nearly 4 million Syrians return home two years after political transition",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168961",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:57:52+00:00"
-  },
-  {
-   "id": "a-70f9b56ed286",
-   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168958",
-   "published_date": "2026-12-08",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and how best to fight the growing scourge.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:57:52+00:00"
-  },
-  {
-   "id": "a-b1868eb26da5",
-   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168957",
-   "published_date": "2026-12-08",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-08T17:57:52+00:00"
-  },
-  {
-   "id": "a-8a8dd8ae5344",
-   "title": "Humanitarians seek $37 billion for aid operations in 2027",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
-   "published_date": "2026-12-07",
-   "doc_type": "outbreak news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:20:18+00:00"
-  },
-  {
-   "id": "a-8faee36ccf6f",
-   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-   "published_date": "2026-12-07",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:19:56+00:00"
-  },
-  {
-   "id": "a-5df90e243076",
-   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-   "published_date": "2026-12-07",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:19:45+00:00"
-  },
-  {
-   "id": "a-00041c9260ab",
-   "title": "Live: Myanmar crisis in the spotlight",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-   "published_date": "2026-12-07",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:19:34+00:00"
-  },
-  {
-   "id": "a-3dff625eeeae",
-   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-   "published_date": "2026-12-07",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:19:23+00:00"
-  },
-  {
-   "id": "a-95ea38c2246f",
-   "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-   "published_date": "2026-12-07",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:19:13+00:00"
-  },
-  {
-   "id": "a-415c89dabd70",
-   "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
-   "published_date": "2026-12-07",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-10T09:19:02+00:00"
-  },
-  {
-   "id": "a-1d9d6386ca81",
-   "title": "Guterres: International humanitarian law under serious attack worldwide",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-   "published_date": "2026-12-07",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-09T20:22:07+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-16T05:56:54+00:00",
- "sources_ok": "5/7"
+ "updated_at": "2026-12-17T00:07:04+00:00",
+ "sources_ok": "6/7"
 }
