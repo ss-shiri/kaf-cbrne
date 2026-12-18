@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-9068bf47633c",
+   "title": "CDC Announces Expansion Updates to Traveler-based Genomic Surveillance Program",
+   "source_name": "CDC Newsroom",
+   "source_url": "https://www.cdc.gov/media/releases/2026/cdc-announces-expansion-updates-to-traveler-based-genomic-surveillance-program.html",
+   "published_date": "2026-12-18",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Learn about CDC's expanded airport genomic surveillance and how it detects travel-linked threats.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T21:50:39+00:00"
+  },
+  {
+   "id": "a-6e561c72b578",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-18",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T21:50:34+00:00"
+  },
+  {
    "id": "a-6dc2cedee9ae",
    "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
    "source_name": "IAEA",
@@ -2011,40 +2045,6 @@
    "ingested_at": "2026-12-11T05:42:19+00:00"
   },
   {
-   "id": "a-160b0b130066",
-   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "published_date": "2026-12-10",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:19+00:00"
-  },
-  {
-   "id": "a-bc38cc74e4ed",
-   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max <=5.9.0, ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:19+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-18T17:56:03+00:00",
+ "updated_at": "2026-12-18T22:02:11+00:00",
  "sources_ok": "6/7"
 }
