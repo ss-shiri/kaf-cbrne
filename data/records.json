@@ -1,7 +1,58 @@
 {
- "compiled": "2026-12-17",
+ "compiled": "2026-12-18",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-09bb3ff87c18",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-17",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T00:22:43+00:00"
+  },
+  {
+   "id": "a-332641560032",
+   "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169024",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T00:20:40+00:00"
+  },
+  {
+   "id": "a-fd2d7d412185",
+   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169023",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T00:20:40+00:00"
+  },
   {
    "id": "a-d1a065f8d538",
    "title": "Crebri Technologies ERP",
@@ -1654,6 +1705,57 @@
    "ingested_at": "2026-12-11T23:06:50+00:00"
   },
   {
+   "id": "a-6b11e9c576ed",
+   "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+   "published_date": "2026-12-10",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T00:20:31+00:00"
+  },
+  {
+   "id": "a-58a19e33e8ed",
+   "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T00:20:31+00:00"
+  },
+  {
+   "id": "a-968f0c29b1c5",
+   "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
+   "published_date": "2026-12-10",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-18T00:20:31+00:00"
+  },
+  {
    "id": "a-78123553b443",
    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
    "source_name": "UN News",
@@ -1943,108 +2045,6 @@
    "ingested_at": "2026-12-11T05:42:19+00:00"
   },
   {
-   "id": "a-688a32254709",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-12-10",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:18+00:00"
-  },
-  {
-   "id": "a-76e2944cd86f",
-   "title": "Systerel S2OPC",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "published_date": "2026-12-10",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:18+00:00"
-  },
-  {
-   "id": "a-742b62ec2da2",
-   "title": "Sunhillo Sureline",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "published_date": "2026-12-10",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-2026-112350, ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:18+00:00"
-  },
-  {
-   "id": "a-9d6685fb4e0e",
-   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "published_date": "2026-12-10",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:18+00:00"
-  },
-  {
-   "id": "a-df196c9368af",
-   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168983",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:38:19+00:00"
-  },
-  {
-   "id": "a-09d33af57730",
-   "title": "Security Council LIVE: Afghanistan in the spotlight",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168975",
-   "published_date": "2026-12-10",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society on the current ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:38:19+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-17T19:52:08+00:00",
+ "updated_at": "2026-12-18T00:32:25+00:00",
  "sources_ok": "6/7"
 }
