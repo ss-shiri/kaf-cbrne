@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-0a77ffce4cbe",
+   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169034",
+   "published_date": "2026-12-18",
+   "doc_type": "news",
+   "domain_tags": [
+    "Explosives"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-19T21:03:26+00:00"
+  },
+  {
+   "id": "a-66717fb204ba",
+   "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169035",
+   "published_date": "2026-12-18",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-19T21:03:25+00:00"
+  },
+  {
    "id": "a-9068bf47633c",
    "title": "CDC Announces Expansion Updates to Traveler-based Genomic Surveillance Program",
    "source_name": "CDC Newsroom",
@@ -494,6 +528,23 @@
    "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
    "why_it_matters": "",
    "ingested_at": "2026-12-16T23:53:51+00:00"
+  },
+  {
+   "id": "a-c019c9d997bd",
+   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-19T21:03:33+00:00"
   },
   {
    "id": "a-2699747aaa66",
@@ -1994,57 +2045,6 @@
    "ingested_at": "2026-12-13T05:53:00+00:00"
   },
   {
-   "id": "a-ce6e4da2bbf1",
-   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-   "published_date": "2026-12-10",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T23:10:47+00:00"
-  },
-  {
-   "id": "a-884f6d41d403",
-   "title": "Dynon SkyView HDX EFIS",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:19+00:00"
-  },
-  {
-   "id": "a-3f6e0ab5f312",
-   "title": "Sungrow Logger1000A",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T05:42:19+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-19T17:08:13+00:00",
+ "updated_at": "2026-12-19T21:14:47+00:00",
  "sources_ok": "6/7"
 }
