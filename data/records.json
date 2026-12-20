@@ -394,6 +394,23 @@
    "ingested_at": "2026-12-17T19:37:37+00:00"
   },
   {
+   "id": "a-8186ebb133a3",
+   "title": "Security Council LIVE: How do we make peace last?",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-20T04:29:11+00:00"
+  },
+  {
    "id": "a-57f6eb3d6d3b",
    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
    "source_name": "CISA Advisories",
@@ -2028,23 +2045,6 @@
    "ingested_at": "2026-12-13T05:53:00+00:00"
   },
   {
-   "id": "a-3c29c9601aad",
-   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168981",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:00+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-20T00:07:36+00:00",
+ "updated_at": "2026-12-20T04:47:19+00:00",
  "sources_ok": "6/7"
 }
