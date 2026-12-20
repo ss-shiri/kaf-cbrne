@@ -3,6 +3,23 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-4a4e64b61fa7",
+   "title": "Sudan National Cancer Institute Restarts Radiotherapy Services with Support of IAEA Rays of Hope Initiative",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/sudan-national-cancer-institute-restarts-radiotherapy-services-with-support-of-iaea-rays-of-hope-initiative",
+   "published_date": "2026-12-20",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-20T11:52:08+00:00"
+  },
+  {
    "id": "a-0a77ffce4cbe",
    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
    "source_name": "UN News",
@@ -2028,23 +2045,6 @@
    "ingested_at": "2026-12-13T05:53:06+00:00"
   },
   {
-   "id": "a-51bc0a705f48",
-   "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168982",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:00+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-20T04:47:19+00:00",
+ "updated_at": "2026-12-20T12:03:07+00:00",
  "sources_ok": "6/7"
 }
