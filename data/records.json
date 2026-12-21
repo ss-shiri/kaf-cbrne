@@ -3,6 +3,23 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-3bfc017b06d9",
+   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169038",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-21T22:27:13+00:00"
+  },
+  {
    "id": "a-0e86c7377054",
    "title": "The IAEA in 2026",
    "source_name": "IAEA",
@@ -18,6 +35,23 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-21T14:44:10+00:00"
+  },
+  {
+   "id": "a-ee88eda13e33",
+   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169037",
+   "published_date": "2026-12-20",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-21T22:27:13+00:00"
   },
   {
    "id": "a-a351e8f1be87",
@@ -443,6 +477,40 @@
    "summary": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW) THE HAGUE, Netherlands— 20 November 2026 — More than 200 ...",
    "why_it_matters": "",
    "ingested_at": "2026-12-17T19:37:37+00:00"
+  },
+  {
+   "id": "a-5c74a0154bf6",
+   "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-21T22:27:39+00:00"
+  },
+  {
+   "id": "a-5761a0b4cb4f",
+   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-21T22:27:28+00:00"
   },
   {
    "id": "a-8186ebb133a3",
@@ -1977,74 +2045,6 @@
    "ingested_at": "2026-12-13T21:10:44+00:00"
   },
   {
-   "id": "a-e2af3c212fcb",
-   "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Thabisa Msakwiza was just 14 when her childhood was suddenly upended. Pregnant by a fellow student, the Malawian schoolgirl was swiftly forced into marriage – and instead of staying in school as planned, she became a wife and mother.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:34+00:00"
-  },
-  {
-   "id": "a-44b04a83a0cb",
-   "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN child rights agency, UNICEF, is seeking $7.63 billion to deliver lifesaving assistance to 73 million children worldwide next year.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:29+00:00"
-  },
-  {
-   "id": "a-c2cd05f814ae",
-   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:23+00:00"
-  },
-  {
-   "id": "a-6e2f6db04d07",
-   "title": "Security Council LIVE: Afghanistan in the spotlight",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
-   "published_date": "2026-12-10",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society on the current ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:17+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-21T15:01:17+00:00",
+ "updated_at": "2026-12-21T22:43:14+00:00",
  "sources_ok": "6/7"
 }
