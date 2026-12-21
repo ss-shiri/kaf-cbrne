@@ -3,6 +3,23 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-0e86c7377054",
+   "title": "The IAEA in 2026",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-21T14:44:10+00:00"
+  },
+  {
    "id": "a-a351e8f1be87",
    "title": "Sudan Restores Cancer Treatment with IAEA Support",
    "source_name": "IAEA",
@@ -2028,23 +2045,6 @@
    "ingested_at": "2026-12-13T05:53:17+00:00"
   },
   {
-   "id": "a-12cf374829cd",
-   "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
-   "published_date": "2026-12-10",
-   "doc_type": "policy",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:53:12+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-21T05:15:28+00:00",
+ "updated_at": "2026-12-21T15:01:17+00:00",
  "sources_ok": "6/7"
 }
