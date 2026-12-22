@@ -1,7 +1,58 @@
 {
- "compiled": "2026-12-21",
+ "compiled": "2026-12-22",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-8b534bc09db2",
+   "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169043",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T06:12:08+00:00"
+  },
+  {
+   "id": "a-e01b8147be3e",
+   "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169041",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T06:12:08+00:00"
+  },
+  {
+   "id": "a-6bd7d6552d0e",
+   "title": "Famine projected in three areas of South Sudan by March",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169040",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T06:12:08+00:00"
+  },
   {
    "id": "a-3bfc017b06d9",
    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
@@ -171,6 +222,23 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-18T17:33:57+00:00"
+  },
+  {
+   "id": "a-df660b966942",
+   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T06:12:20+00:00"
   },
   {
    "id": "a-09bb3ff87c18",
@@ -477,6 +545,23 @@
    "summary": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW) THE HAGUE, Netherlands— 20 November 2026 — More than 200 ...",
    "why_it_matters": "",
    "ingested_at": "2026-12-17T19:37:37+00:00"
+  },
+  {
+   "id": "a-76b153ccba69",
+   "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+   "published_date": "2026-12-16",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T06:12:31+00:00"
   },
   {
    "id": "a-5c74a0154bf6",
@@ -1943,106 +2028,21 @@
    "ingested_at": "2026-12-11T23:06:50+00:00"
   },
   {
-   "id": "a-6b11e9c576ed",
-   "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+   "id": "a-6e2f6db04d07",
+   "title": "Security Council LIVE: Afghanistan in the spotlight",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
    "published_date": "2026-12-10",
    "doc_type": "statement",
    "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-18T00:20:31+00:00"
-  },
-  {
-   "id": "a-58a19e33e8ed",
-   "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-18T00:20:31+00:00"
-  },
-  {
-   "id": "a-968f0c29b1c5",
-   "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-18T00:20:31+00:00"
-  },
-  {
-   "id": "a-78123553b443",
-   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
     "Multi"
    ],
    "topic_tags": [],
    "reliability": "B2",
    "needs_review": true,
-   "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows ...",
+   "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society on the current ...",
    "why_it_matters": "",
-   "ingested_at": "2026-12-13T21:11:06+00:00"
-  },
-  {
-   "id": "a-ac31446e6928",
-   "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T21:10:55+00:00"
-  },
-  {
-   "id": "a-94091b6778da",
-   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
-   "published_date": "2026-12-10",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T21:10:44+00:00"
+   "ingested_at": "2026-12-22T06:15:18+00:00"
   },
   {
    "id": "nuc-02",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-21T22:43:14+00:00",
+ "updated_at": "2026-12-22T06:26:13+00:00",
  "sources_ok": "6/7"
 }
