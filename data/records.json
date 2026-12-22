@@ -3,6 +3,57 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-720e6b1dcb15",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-22",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T22:55:03+00:00"
+  },
+  {
+   "id": "a-aa113d6f7e4f",
+   "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169054",
+   "published_date": "2026-12-22",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T22:53:03+00:00"
+  },
+  {
+   "id": "a-f7a6ea3590dc",
+   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169058",
+   "published_date": "2026-12-22",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T22:53:02+00:00"
+  },
+  {
    "id": "a-8a8b4f236360",
    "title": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
    "source_name": "CDC Newsroom",
@@ -239,6 +290,57 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-18T17:33:57+00:00"
+  },
+  {
+   "id": "a-59144f0e3023",
+   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T22:53:21+00:00"
+  },
+  {
+   "id": "a-2787942c8ebb",
+   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T22:53:15+00:00"
+  },
+  {
+   "id": "a-fcdfc3ebbac1",
+   "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+   "published_date": "2026-12-17",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-22T22:53:09+00:00"
   },
   {
    "id": "a-df660b966942",
@@ -1943,108 +2045,6 @@
    "ingested_at": "2026-12-12T14:21:25+00:00"
   },
   {
-   "id": "a-5121ceb4dbb9",
-   "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
-   "source_name": "CDC Newsroom",
-   "source_url": "https://www.cdc.gov/media/releases/2026/cdc-director-dr-erica-schwartz-adopts-national-definition-for-measles-associated-deaths.html",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T23:10:51+00:00"
-  },
-  {
-   "id": "a-ba9e8fc95f08",
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "published_date": "2026-12-11",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T23:10:45+00:00"
-  },
-  {
-   "id": "a-1ccab0c04613",
-   "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW) The Kingdom of Belgium has contributed EUR 280,000 to the Trust Fund for ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T23:06:51+00:00"
-  },
-  {
-   "id": "a-06a5c6f2bcd6",
-   "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T23:06:50+00:00"
-  },
-  {
-   "id": "a-d5b7f9cf51dc",
-   "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T23:06:50+00:00"
-  },
-  {
-   "id": "a-0538a1dbafac",
-   "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-11T23:06:50+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-22T16:45:03+00:00",
+ "updated_at": "2026-12-22T23:03:41+00:00",
  "sources_ok": "6/7"
 }
