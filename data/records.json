@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-65c291ccc638",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-23",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-23T20:34:01+00:00"
+  },
+  {
+   "id": "a-f3f0faa50911",
+   "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+   "published_date": "2026-12-23",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Open the source for details.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-23T20:29:51+00:00"
+  },
+  {
    "id": "a-8a7630b14680",
    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
    "source_name": "UN News",
@@ -256,6 +290,23 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-20T11:52:08+00:00"
+  },
+  {
+   "id": "a-0f0af49f5c7d",
+   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+   "published_date": "2026-12-18",
+   "doc_type": "news",
+   "domain_tags": [
+    "Explosives"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-23T20:30:10+00:00"
   },
   {
    "id": "a-0a77ffce4cbe",
@@ -1875,6 +1926,23 @@
    "ingested_at": "2026-12-13T05:52:59+00:00"
   },
   {
+   "id": "a-85bc78e936b7",
+   "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+   "published_date": "2026-12-11",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-23T20:33:35+00:00"
+  },
+  {
    "id": "a-5121ceb4dbb9",
    "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
    "source_name": "CDC Newsroom",
@@ -1975,74 +2043,6 @@
    "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
    "why_it_matters": "",
    "ingested_at": "2026-12-16T23:55:36+00:00"
-  },
-  {
-   "id": "a-279a355af82d",
-   "title": "Security Council LIVE: Syria’s fragile progress",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:55:30+00:00"
-  },
-  {
-   "id": "a-da0b896269cd",
-   "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:55:24+00:00"
-  },
-  {
-   "id": "a-5d1c5fe67cd1",
-   "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:55:18+00:00"
-  },
-  {
-   "id": "a-2aeb34ca597e",
-   "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
-   "source_name": "CDC Newsroom",
-   "source_url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767059",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:35+00:00"
   },
   {
    "id": "nuc-02",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-23T13:37:56+00:00",
+ "updated_at": "2026-12-23T20:47:14+00:00",
  "sources_ok": "5/7"
 }
