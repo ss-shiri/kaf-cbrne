@@ -3,6 +3,159 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-7414332b5527",
+   "title": "UN urges ratification of cybercrime treaty as threat grows",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169069",
+   "published_date": "2026-12-24",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:26+00:00"
+  },
+  {
+   "id": "a-05a48e59fa91",
+   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169073",
+   "published_date": "2026-12-24",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:25+00:00"
+  },
+  {
+   "id": "a-8c5913cee9c1",
+   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169063",
+   "published_date": "2026-12-24",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:25+00:00"
+  },
+  {
+   "id": "a-d31e72aa31f9",
+   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169071",
+   "published_date": "2026-12-24",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:25+00:00"
+  },
+  {
+   "id": "a-135c3f29248d",
+   "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169070",
+   "published_date": "2026-12-24",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:25+00:00"
+  },
+  {
+   "id": "a-d691fd845aa8",
+   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+   "published_date": "2026-12-23",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:33+00:00"
+  },
+  {
+   "id": "a-29063d5cab9b",
+   "title": "Iran: Repression intensifies a year after protest crackdown",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169062",
+   "published_date": "2026-12-23",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:27+00:00"
+  },
+  {
+   "id": "a-05e3d3a34534",
+   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169065",
+   "published_date": "2026-12-23",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:26+00:00"
+  },
+  {
+   "id": "a-5be7cbcb5ef1",
+   "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169064",
+   "published_date": "2026-12-23",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:26+00:00"
+  },
+  {
    "id": "a-c961b1439849",
    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
    "source_name": "UN News",
@@ -86,6 +239,108 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-23T13:27:12+00:00"
+  },
+  {
+   "id": "a-91e03d17e04c",
+   "title": "As super El Niño peaks, impact will last through 2027",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+   "published_date": "2026-12-22",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:08+00:00"
+  },
+  {
+   "id": "a-bddfe1a0713b",
+   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+   "published_date": "2026-12-22",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:02+00:00"
+  },
+  {
+   "id": "a-563da4984972",
+   "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+   "published_date": "2026-12-22",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:56+00:00"
+  },
+  {
+   "id": "a-d010c7668217",
+   "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+   "published_date": "2026-12-22",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:50+00:00"
+  },
+  {
+   "id": "a-58ecaea883ea",
+   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+   "published_date": "2026-12-22",
+   "doc_type": "news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:44+00:00"
+  },
+  {
+   "id": "a-176bcd2429db",
+   "title": "UN80: What’s changed, what’s next and why UN reform matters",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+   "published_date": "2026-12-22",
+   "doc_type": "policy",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:32:38+00:00"
   },
   {
    "id": "a-a226e61682d0",
@@ -173,6 +428,108 @@
    "ingested_at": "2026-12-22T16:36:28+00:00"
   },
   {
+   "id": "a-60f45b99ad9a",
+   "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:41+00:00"
+  },
+  {
+   "id": "a-48e1a84a1b82",
+   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:35+00:00"
+  },
+  {
+   "id": "a-29f65f9dd2e0",
+   "title": "Famine projected in three areas of South Sudan by March",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:30+00:00"
+  },
+  {
+   "id": "a-3fc8dca670e7",
+   "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:25+00:00"
+  },
+  {
+   "id": "a-d578438d90d0",
+   "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+   "published_date": "2026-12-21",
+   "doc_type": "policy",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:19+00:00"
+  },
+  {
+   "id": "a-1122fe796b07",
+   "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+   "published_date": "2026-12-21",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:13+00:00"
+  },
+  {
    "id": "a-8b534bc09db2",
    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
    "source_name": "UN News",
@@ -258,6 +615,40 @@
    "ingested_at": "2026-12-21T14:44:10+00:00"
   },
   {
+   "id": "a-754634ef5dea",
+   "title": "The courage to speak out and defend human rights",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+   "published_date": "2026-12-20",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:52+00:00"
+  },
+  {
+   "id": "a-99348ebf2b11",
+   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+   "published_date": "2026-12-20",
+   "doc_type": "outbreak news",
+   "domain_tags": [
+    "Biological"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:47+00:00"
+  },
+  {
    "id": "a-ee88eda13e33",
    "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
    "source_name": "UN News",
@@ -307,6 +698,57 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-20T11:52:08+00:00"
+  },
+  {
+   "id": "a-a38740f021bf",
+   "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+   "published_date": "2026-12-19",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:33:58+00:00"
+  },
+  {
+   "id": "a-1dea656b7693",
+   "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+   "published_date": "2026-12-18",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:34:21+00:00"
+  },
+  {
+   "id": "a-5de6c28c7d53",
+   "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+   "published_date": "2026-12-18",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-24T18:34:15+00:00"
   },
   {
    "id": "a-023e67cfa78f",
@@ -1603,448 +2045,6 @@
    "ingested_at": "2026-12-16T05:46:15+00:00"
   },
   {
-   "id": "a-fe97753b8b70",
-   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169002",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-17T05:22:25+00:00"
-  },
-  {
-   "id": "a-52aed167d821",
-   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169001",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-17T05:22:25+00:00"
-  },
-  {
-   "id": "a-8e9cbd8c29af",
-   "title": "Security Council LIVE: Ukraine under fire",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168998",
-   "published_date": "2026-12-14",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-17T05:22:25+00:00"
-  },
-  {
-   "id": "a-44fc4e6a7f0e",
-   "title": "Serbia: UN official calls for investigation after deadly blast",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Explosives"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:55+00:00"
-  },
-  {
-   "id": "a-ed0e8df92d4d",
-   "title": "El Niño threatens more than 2 million children in Burundi",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:50+00:00"
-  },
-  {
-   "id": "a-2cdfa7fd3c30",
-   "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:44+00:00"
-  },
-  {
-   "id": "a-f0a08aed2abd",
-   "title": "Security Council LIVE: Ukraine under fire",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
-   "published_date": "2026-12-14",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:38+00:00"
-  },
-  {
-   "id": "a-156ea82db9bb",
-   "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the world and the future of the Organization.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:32+00:00"
-  },
-  {
-   "id": "a-f18169dfe464",
-   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:27+00:00"
-  },
-  {
-   "id": "a-17aeae3d2c29",
-   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:22+00:00"
-  },
-  {
-   "id": "a-4f33b07d8923",
-   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-   "published_date": "2026-12-14",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-15T11:54:58+00:00"
-  },
-  {
-   "id": "a-178ca6322fef",
-   "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-15T11:54:36+00:00"
-  },
-  {
-   "id": "a-9a58e8ff539b",
-   "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-15T11:54:36+00:00"
-  },
-  {
-   "id": "a-c45dadd79ef8",
-   "title": "Serbia: UN official calls for investigation after deadly blast",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168995",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Explosives"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-14T13:26:39+00:00"
-  },
-  {
-   "id": "a-a5afc32c5b66",
-   "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-14T13:26:27+00:00"
-  },
-  {
-   "id": "a-209c86dc53a0",
-   "title": "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/news/lebanon-makes-steady-progress-in-cancer-control-review-finds",
-   "published_date": "2026-12-14",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-14T13:26:27+00:00"
-  },
-  {
-   "id": "a-767c3f097cdc",
-   "title": "Treating malnutrition, one child at a time in central Haiti",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
-   "published_date": "2026-12-13",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:55:01+00:00"
-  },
-  {
-   "id": "a-ba0fed37bc70",
-   "title": "Treating malnutrition, one child at a time in central Haiti",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168986",
-   "published_date": "2026-12-13",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T21:10:08+00:00"
-  },
-  {
-   "id": "a-c01fdad1a1d8",
-   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-   "published_date": "2026-12-12",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:55:12+00:00"
-  },
-  {
-   "id": "a-2ac1a07c4033",
-   "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
-   "published_date": "2026-12-12",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:55:07+00:00"
-  },
-  {
-   "id": "a-4822d5240c6b",
-   "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168994",
-   "published_date": "2026-12-12",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T21:10:08+00:00"
-  },
-  {
-   "id": "a-abf0d577ed10",
-   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1168987",
-   "published_date": "2026-12-12",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-13T05:52:59+00:00"
-  },
-  {
-   "id": "a-5121ceb4dbb9",
-   "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
-   "source_name": "CDC Newsroom",
-   "source_url": "https://www.cdc.gov/media/releases/2026/cdc-director-dr-erica-schwartz-adopts-national-definition-for-measles-associated-deaths.html",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-24T10:04:11+00:00"
-  },
-  {
-   "id": "a-1ccab0c04613",
-   "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW) The Kingdom of Belgium has contributed EUR 280,000 to the Trust Fund for ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-24T09:59:39+00:00"
-  },
-  {
-   "id": "a-06a5c6f2bcd6",
-   "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-24T09:59:38+00:00"
-  },
-  {
-   "id": "a-d5b7f9cf51dc",
-   "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
-   "source_name": "IAEA",
-   "source_url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
-   "published_date": "2026-12-11",
-   "doc_type": "news",
-   "domain_tags": [
-    "Nuclear"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Open the source for details.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-24T09:59:38+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-24T10:15:48+00:00",
+ "updated_at": "2026-12-24T18:41:15+00:00",
  "sources_ok": "6/7"
 }
