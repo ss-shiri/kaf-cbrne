@@ -1,5 +1,5 @@
 {
- "compiled": "2026-12-25",
+ "compiled": "2026-12-26",
  "source": "curated + auto",
  "records": [
   {
@@ -1516,6 +1516,58 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-de79da8274f3",
+   "title": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work",
+   "published_date": "2026-12-15",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situation in the Middle East (Syria). (UN ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T00:59:48+00:00"
+  },
+  {
+   "id": "a-1b3ff25e3cd3",
+   "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/12/statement-director-general-opcw-sabrina-dallafior-united-nations-security",
+   "published_date": "2026-12-15",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear",
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work of the Organisation for the Prohibition of ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T00:59:48+00:00"
+  },
+  {
+   "id": "a-0caf0bb6cde4",
+   "title": "What is Radiation?",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/what-is-radiation",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Radiation is energy that moves from one place to another in a form that can be described as waves or particles. We are exposed to radiation in our everyday life.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T00:59:46+00:00"
+  },
+  {
    "id": "a-c019c9d997bd",
    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
    "source_name": "UN News",
@@ -1992,58 +2044,6 @@
    "ingested_at": "2026-12-16T05:46:31+00:00"
   },
   {
-   "id": "a-afa798204115",
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:31+00:00"
-  },
-  {
-   "id": "a-e3be6b687630",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:31+00:00"
-  },
-  {
-   "id": "a-fc9d4324e925",
-   "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
-   "published_date": "2026-12-15",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Nuclear",
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council ppuhm Tue 15/12/2026 - 13:50 As delivered New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:16+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2227,6 +2227,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-25T18:51:09+00:00",
- "sources_ok": "6/7"
+ "updated_at": "2026-12-26T01:10:37+00:00",
+ "sources_ok": "5/7"
 }
