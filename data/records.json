@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-e544ca3793b2",
+   "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169068",
+   "published_date": "2026-12-26",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T17:32:27+00:00"
+  },
+  {
+   "id": "a-7b3cb9f02df7",
+   "title": "Christmas in Gaza: Wishes of peace and justice for all",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169074",
+   "published_date": "2026-12-25",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T17:32:27+00:00"
+  },
+  {
    "id": "a-c03bbd272289",
    "title": "Yemen: Women forced into roadside births amid funding cuts",
    "source_name": "UN News",
@@ -103,6 +137,40 @@
    "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and ...",
    "why_it_matters": "",
    "ingested_at": "2026-12-24T18:32:25+00:00"
+  },
+  {
+   "id": "a-1936afd0c977",
+   "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+   "published_date": "2026-12-23",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T17:32:54+00:00"
+  },
+  {
+   "id": "a-2475f0aac88a",
+   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+   "published_date": "2026-12-23",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T17:32:42+00:00"
   },
   {
    "id": "a-2c66cd34ec48",
@@ -1516,6 +1584,40 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-465c8278e2aa",
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T17:36:33+00:00"
+  },
+  {
+   "id": "a-e50515888520",
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T17:36:32+00:00"
+  },
+  {
    "id": "a-e3be6b687630",
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "source_name": "CISA Advisories",
@@ -1943,108 +2045,6 @@
    "ingested_at": "2026-12-16T05:46:32+00:00"
   },
   {
-   "id": "a-08c6f59ea58e",
-   "title": "Siemens debsbom",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
-   "id": "a-0eb6718c6a83",
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
-   "id": "a-937ad6062900",
-   "title": "Siemens Building X Access for Android/iOS",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
-   "id": "a-5f8fc4a0d6b0",
-   "title": "Advance Care IP Nurse Call System",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
-   "id": "a-a4b4b4281217",
-   "title": "Siemens Polarion",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:31+00:00"
-  },
-  {
-   "id": "a-c56cd078790d",
-   "title": "Siemens COMOS",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:31+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-26T09:44:33+00:00",
- "sources_ok": "5/7"
+ "updated_at": "2026-12-26T17:53:29+00:00",
+ "sources_ok": "6/7"
 }
