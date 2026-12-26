@@ -1584,6 +1584,91 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-08c6f59ea58e",
+   "title": "Siemens debsbom",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T21:40:26+00:00"
+  },
+  {
+   "id": "a-937ad6062900",
+   "title": "Siemens Building X Access for Android/iOS",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T21:40:25+00:00"
+  },
+  {
+   "id": "a-a4b4b4281217",
+   "title": "Siemens Polarion",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T21:40:25+00:00"
+  },
+  {
+   "id": "a-0eb6718c6a83",
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T21:40:25+00:00"
+  },
+  {
+   "id": "a-5f8fc4a0d6b0",
+   "title": "Advance Care IP Nurse Call System",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-26T21:40:24+00:00"
+  },
+  {
    "id": "a-465c8278e2aa",
    "title": "Siemens WIBU CodeMeter Runtime",
    "source_name": "CISA Advisories",
@@ -1960,91 +2045,6 @@
    "ingested_at": "2026-12-16T05:46:33+00:00"
   },
   {
-   "id": "a-f2d6287b5554",
-   "title": "Mitsubishi Electric GX Works3",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Biological"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:33+00:00"
-  },
-  {
-   "id": "a-a557e7f2dd15",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
-   "id": "a-d29b4f4b57de",
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
-   "id": "a-35fa85c717e8",
-   "title": "Schneider Electric Google Brotli Decoder",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
-   "id": "a-6b6e7cf46d14",
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:32+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-26T17:53:29+00:00",
+ "updated_at": "2026-12-26T21:57:08+00:00",
  "sources_ok": "6/7"
 }
