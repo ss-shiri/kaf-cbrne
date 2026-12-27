@@ -1,5 +1,5 @@
 {
- "compiled": "2026-12-26",
+ "compiled": "2026-12-27",
  "source": "curated + auto",
  "records": [
   {
@@ -1584,6 +1584,57 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-a557e7f2dd15",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-27T05:12:55+00:00"
+  },
+  {
+   "id": "a-d29b4f4b57de",
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-27T05:12:55+00:00"
+  },
+  {
+   "id": "a-35fa85c717e8",
+   "title": "Schneider Electric Google Brotli Decoder",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-27T05:12:55+00:00"
+  },
+  {
    "id": "a-08c6f59ea58e",
    "title": "Siemens debsbom",
    "source_name": "CISA Advisories",
@@ -1994,57 +2045,6 @@
    "ingested_at": "2026-12-16T05:46:33+00:00"
   },
   {
-   "id": "a-cd6fa7d60ef8",
-   "title": "Siemens SIMATIC S7-1500",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:33+00:00"
-  },
-  {
-   "id": "a-52b2c995e9e0",
-   "title": "Siemens SICAM FCM Configurator",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:33+00:00"
-  },
-  {
-   "id": "a-0d7c55b90300",
-   "title": "CISA Malcolm",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE-2026-140286, ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T05:46:33+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-26T21:57:08+00:00",
+ "updated_at": "2026-12-27T05:28:10+00:00",
  "sources_ok": "6/7"
 }
