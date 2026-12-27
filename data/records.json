@@ -3,6 +3,23 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-287bb99f92cd",
+   "title": "Escalating violence forces thousands to flee in Sudan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169076",
+   "published_date": "2026-12-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-27T19:31:01+00:00"
+  },
+  {
    "id": "a-e544ca3793b2",
    "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
    "source_name": "UN News",
@@ -1584,6 +1601,23 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-8b848032f2a5",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-27T19:33:04+00:00"
+  },
+  {
    "id": "a-52b2c995e9e0",
    "title": "Siemens SICAM FCM Configurator",
    "source_name": "CISA Advisories",
@@ -2011,40 +2045,6 @@
    "ingested_at": "2026-12-16T23:53:54+00:00"
   },
   {
-   "id": "a-9a55c9b4787e",
-   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169009",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:53:53+00:00"
-  },
-  {
-   "id": "a-b79f84378d63",
-   "title": "Cuba facing its ‘most difficult year’ in decades",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169010",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:53:53+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-27T13:12:58+00:00",
+ "updated_at": "2026-12-27T19:42:42+00:00",
  "sources_ok": "6/7"
 }
