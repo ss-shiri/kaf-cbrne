@@ -1,7 +1,41 @@
 {
- "compiled": "2026-12-27",
+ "compiled": "2026-12-28",
  "source": "curated + auto",
  "records": [
+  {
+   "id": "a-edec59ecd4c3",
+   "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169077",
+   "published_date": "2026-12-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T00:49:06+00:00"
+  },
+  {
+   "id": "a-c7e23677a525",
+   "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169072",
+   "published_date": "2026-12-27",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T00:49:06+00:00"
+  },
   {
    "id": "a-287bb99f92cd",
    "title": "Escalating violence forces thousands to flee in Sudan",
@@ -69,6 +103,23 @@
    "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
    "why_it_matters": "",
    "ingested_at": "2026-12-25T18:34:24+00:00"
+  },
+  {
+   "id": "a-bcf4b3a1971b",
+   "title": "UN urges ratification of cybercrime treaty as threat grows",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+   "published_date": "2026-12-24",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T00:49:21+00:00"
   },
   {
    "id": "a-7414332b5527",
@@ -154,6 +205,23 @@
    "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and ...",
    "why_it_matters": "",
    "ingested_at": "2026-12-24T18:32:25+00:00"
+  },
+  {
+   "id": "a-333d564cb726",
+   "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+   "published_date": "2026-12-23",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T00:49:32+00:00"
   },
   {
    "id": "a-1936afd0c977",
@@ -1977,74 +2045,6 @@
    "ingested_at": "2026-12-16T23:54:17+00:00"
   },
   {
-   "id": "a-d123c9cbe927",
-   "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:11+00:00"
-  },
-  {
-   "id": "a-9ea38cf60ce2",
-   "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:06+00:00"
-  },
-  {
-   "id": "a-5f82dafc9328",
-   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:00+00:00"
-  },
-  {
-   "id": "a-9344425d7a8d",
-   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169008",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:53:54+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-27T19:42:42+00:00",
+ "updated_at": "2026-12-28T01:09:27+00:00",
  "sources_ok": "6/7"
 }
