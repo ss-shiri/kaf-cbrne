@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-d7e676c215ec",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published_date": "2026-12-28",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T22:14:36+00:00"
+  },
+  {
+   "id": "a-a13fb955f8df",
+   "title": "UN envoy urges stronger protection for children caught in armed conflict",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169079",
+   "published_date": "2026-12-28",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T22:12:33+00:00"
+  },
+  {
    "id": "a-edec59ecd4c3",
    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
    "source_name": "UN News",
@@ -2011,40 +2045,6 @@
    "ingested_at": "2026-12-26T00:59:46+00:00"
   },
   {
-   "id": "a-c019c9d997bd",
-   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-19T21:03:33+00:00"
-  },
-  {
-   "id": "a-2699747aaa66",
-   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169007",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-17T05:22:24+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-28T11:17:43+00:00",
+ "updated_at": "2026-12-28T22:24:33+00:00",
  "sources_ok": "6/7"
 }
