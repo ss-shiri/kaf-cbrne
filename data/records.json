@@ -1669,6 +1669,40 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-9ea38cf60ce2",
+   "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T11:05:39+00:00"
+  },
+  {
+   "id": "a-5f82dafc9328",
+   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-28T11:05:27+00:00"
+  },
+  {
    "id": "a-8b848032f2a5",
    "title": "Siemens SIMATIC S7 PLCs Web Server",
    "source_name": "CISA Advisories",
@@ -2011,40 +2045,6 @@
    "ingested_at": "2026-12-17T05:22:24+00:00"
   },
   {
-   "id": "a-1a70da19c2a3",
-   "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169006",
-   "published_date": "2026-12-15",
-   "doc_type": "news",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-17T05:22:24+00:00"
-  },
-  {
-   "id": "a-3cd635d3b4d2",
-   "title": "Child homicide rates in Latin America and Caribbean triple global average",
-   "source_name": "UN News",
-   "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "B2",
-   "needs_review": true,
-   "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-16T23:54:17+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2228,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-28T01:09:27+00:00",
+ "updated_at": "2026-12-28T11:17:43+00:00",
  "sources_ok": "6/7"
 }
