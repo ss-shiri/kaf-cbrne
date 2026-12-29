@@ -3,6 +3,40 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-0f1b8da0acdf",
+   "title": "Security Council LIVE: US attack on Cuba",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169085",
+   "published_date": "2026-12-29",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "An emergency meeting of the UN Security Council is underway in New York to discuss the missile attack by the United States on Cuba. In his final appearance in the Council before stepping down, the UN chief has said that the 'force of law must prevail over the law of force.'",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-29T17:02:03+00:00"
+  },
+  {
+   "id": "a-18c9751f0391",
+   "title": "Haitians want ‘future with hope’: UN deputy chief",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169084",
+   "published_date": "2026-12-29",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-29T17:02:03+00:00"
+  },
+  {
    "id": "a-90bdb2ecd48b",
    "title": "US military attack on Cuba violates international law says UN chief",
    "source_name": "UN News",
@@ -1720,6 +1754,41 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-1b3ff25e3cd3",
+   "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/12/statement-director-general-opcw-sabrina-dallafior-united-nations-security",
+   "published_date": "2026-12-15",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear",
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work of the Organisation for the Prohibition of ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-29T17:01:26+00:00"
+  },
+  {
+   "id": "a-0caf0bb6cde4",
+   "title": "What is Radiation?",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/what-is-radiation",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Radiation is energy that moves from one place to another in a form that can be described as waves or particles. We are exposed to radiation in our everyday life.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-29T17:01:25+00:00"
+  },
+  {
    "id": "a-c019c9d997bd",
    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
    "source_name": "UN News",
@@ -1975,75 +2044,6 @@
    "ingested_at": "2026-12-26T17:36:33+00:00"
   },
   {
-   "id": "a-e50515888520",
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-26T17:36:32+00:00"
-  },
-  {
-   "id": "a-e3be6b687630",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-26T09:37:14+00:00"
-  },
-  {
-   "id": "a-fc9d4324e925",
-   "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
-   "published_date": "2026-12-15",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Nuclear",
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council ppuhm Tue 15/12/2026 - 13:50 As delivered New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-26T09:36:54+00:00"
-  },
-  {
-   "id": "a-de79da8274f3",
-   "title": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic",
-   "source_name": "OPCW",
-   "source_url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work",
-   "published_date": "2026-12-15",
-   "doc_type": "statement",
-   "domain_tags": [
-    "Chemical"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situation in the Middle East (Syria). (UN ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-26T00:59:48+00:00"
-  },
-  {
    "id": "nuc-02",
    "title": "IAEA chief says interim understanding reopens a path for inspections",
    "source_name": "IAEA DG",
@@ -2227,6 +2227,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-29T06:58:16+00:00",
+ "updated_at": "2026-12-29T17:17:41+00:00",
  "sources_ok": "6/7"
 }
