@@ -3,6 +3,23 @@
  "source": "curated + auto",
  "records": [
   {
+   "id": "a-add78be5475f",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published_date": "2026-12-31",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:20:12+00:00"
+  },
+  {
    "id": "a-9c1235f9f094",
    "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
    "source_name": "IAEA",
@@ -35,6 +52,23 @@
    "summary": "Open the source for details.",
    "why_it_matters": "",
    "ingested_at": "2026-12-31T14:10:09+00:00"
+  },
+  {
+   "id": "a-a748446e5122",
+   "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+   "source_name": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169091",
+   "published_date": "2026-12-30",
+   "doc_type": "news",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "B2",
+   "needs_review": true,
+   "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:16:28+00:00"
   },
   {
    "id": "a-cf97fde5b25a",
@@ -1890,6 +1924,110 @@
    "ingested_at": "2026-12-16T23:53:51+00:00"
   },
   {
+   "id": "a-8b848032f2a5",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:20:15+00:00"
+  },
+  {
+   "id": "a-0eb6718c6a83",
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "source_name": "CISA Advisories",
+   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "published_date": "2026-12-15",
+   "doc_type": "advisory",
+   "domain_tags": [
+    "Multi"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:20:14+00:00"
+  },
+  {
+   "id": "a-fc9d4324e925",
+   "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
+   "published_date": "2026-12-15",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear",
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council ppuhm Tue 15/12/2026 - 13:50 As delivered New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:16:20+00:00"
+  },
+  {
+   "id": "a-de79da8274f3",
+   "title": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work",
+   "published_date": "2026-12-15",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situation in the Middle East (Syria). (UN ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:16:20+00:00"
+  },
+  {
+   "id": "a-1b3ff25e3cd3",
+   "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+   "source_name": "OPCW",
+   "source_url": "https://www.opcw.org/media-centre/news/2026/12/statement-director-general-opcw-sabrina-dallafior-united-nations-security",
+   "published_date": "2026-12-15",
+   "doc_type": "statement",
+   "domain_tags": [
+    "Nuclear",
+    "Chemical"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work of the Organisation for the Prohibition of ...",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:16:20+00:00"
+  },
+  {
+   "id": "a-0caf0bb6cde4",
+   "title": "What is Radiation?",
+   "source_name": "IAEA",
+   "source_url": "http://www.iaea.org/newscenter/news/what-is-radiation",
+   "published_date": "2026-12-15",
+   "doc_type": "news",
+   "domain_tags": [
+    "Nuclear"
+   ],
+   "topic_tags": [],
+   "reliability": "A2",
+   "needs_review": true,
+   "summary": "Radiation is energy that moves from one place to another in a form that can be described as waves or particles. We are exposed to radiation in our everyday life.",
+   "why_it_matters": "",
+   "ingested_at": "2026-12-31T21:16:18+00:00"
+  },
+  {
    "id": "a-52b2c995e9e0",
    "title": "Siemens SICAM FCM Configurator",
    "source_name": "CISA Advisories",
@@ -1905,142 +2043,6 @@
    "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The ...",
    "why_it_matters": "",
    "ingested_at": "2026-12-31T14:10:49+00:00"
-  },
-  {
-   "id": "a-a557e7f2dd15",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T14:10:48+00:00"
-  },
-  {
-   "id": "a-937ad6062900",
-   "title": "Siemens Building X Access for Android/iOS",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T14:10:48+00:00"
-  },
-  {
-   "id": "a-cd6fa7d60ef8",
-   "title": "Siemens SIMATIC S7-1500",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T14:10:48+00:00"
-  },
-  {
-   "id": "a-35fa85c717e8",
-   "title": "Schneider Electric Google Brotli Decoder",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T14:10:47+00:00"
-  },
-  {
-   "id": "a-e50515888520",
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T05:51:16+00:00"
-  },
-  {
-   "id": "a-465c8278e2aa",
-   "title": "Siemens WIBU CodeMeter Runtime",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T05:51:16+00:00"
-  },
-  {
-   "id": "a-e3be6b687630",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T05:51:16+00:00"
-  },
-  {
-   "id": "a-08c6f59ea58e",
-   "title": "Siemens debsbom",
-   "source_name": "CISA Advisories",
-   "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "published_date": "2026-12-15",
-   "doc_type": "advisory",
-   "domain_tags": [
-    "Multi"
-   ],
-   "topic_tags": [],
-   "reliability": "A2",
-   "needs_review": true,
-   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has ...",
-   "why_it_matters": "",
-   "ingested_at": "2026-12-31T05:51:15+00:00"
   },
   {
    "id": "nuc-02",
@@ -2226,6 +2228,6 @@
   }
  ],
  "schema_version": "2.0",
- "updated_at": "2026-12-31T14:22:43+00:00",
- "sources_ok": "5/7"
+ "updated_at": "2026-12-31T21:38:04+00:00",
+ "sources_ok": "6/7"
 }
